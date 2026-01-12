@@ -1,0 +1,1003 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.csky.cds.peripheral>
+  <config Version="0.0.1">
+    <Peripheral Name="GPIOA">
+      <Register Name="MODE" Authority="RW" Address="0x40020a00" Width="32" Description="GPIOx Mode Register"/>
+      <Register Name="OTYPE" Authority="RW" Address="0x40020a04" Width="32" Description="GPIOx Open-Drain UP enable Register"/>
+      <Register Name="OSPEEDL" Authority="RW" Address="0x40020a08" Width="32" Description="GPIOx Output Driving Low Register"/>
+      <Register Name="OSPEEDH" Authority="RW" Address="0x40020a0c" Width="32" Description="GPIOx Output Driving High Register"/>
+      <Register Name="PUPL" Authority="RW" Address="0x40020a10" Width="32" Description="GPIOx Pull-up Low Register"/>
+      <Register Name="PUPH" Authority="RW" Address="0x40020a14" Width="32" Description="GPIOx Pull-up High Register"/>
+      <Register Name="PUDL" Authority="RW" Address="0x40020a18" Width="32" Description="GPIOx Pull-down Low Register"/>
+      <Register Name="PUDH" Authority="RW" Address="0x40020a1c" Width="32" Description="GPIOx Pull-down High Register"/>
+      <Register Name="IDAT" Authority="RW" Address="0x40020a20" Width="32" Description="GPIOx input data Register"/>
+      <Register Name="ODAT" Authority="RW" Address="0x40020a24" Width="32" Description="GPIOx output data Register"/>
+      <Register Name="BSR" Authority="RW" Address="0x40020a28" Width="32" Description="GPIOx Bit Set and Reset Register"/>
+      <Register Name="-  -" Authority="RW" Address="0x40020a2c" Width="32" Description=""/>
+      <Register Name="AFRL" Authority="RW" Address="0x40020a30" Width="32" Description="GPIOx Alternate Function Select Low Register"/>
+      <Register Name="AFRH" Authority="RW" Address="0x40020a34" Width="32" Description="GPIOx Alternate Function Select High Register"/>
+      <Register Name="TGL" Authority="RW" Address="0x40020a38" Width="32" Description="GPIOx Toggle Register"/>
+      <Register Name="IMK" Authority="RW" Address="0x40020a3c" Width="32" Description="GPIOx Input Mask Register"/>
+      <Register Name="-   -" Authority="RW" Address="0x40020a40" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020a44" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020a48" Width="32" Description=""/>
+      <Register Name="DEBEN" Authority="RW" Address="0x40020a4c" Width="32" Description="GPIOx Input Debouce Enable Register"/>
+      <Register Name="AIOEN" Authority="RW" Address="0x40020a50" Width="32" Description="GPIOx Analog IO Function Enable Register"/>
+      <Register Name="PND" Authority="RW" Address="0x40020a54" Width="32" Description="GPIOx Input Interrupt Pending Register"/>
+      <Register Name="PNDCLR" Authority="RW" Address="0x40020a58" Width="32" Description="GPIOx Input Interrupt Pending Clear Register"/>
+      <Register Name="TRG0" Authority="RW" Address="0x40020a5c" Width="32" Description="GPIOx Input Interrupt Trigger Register 0"/>
+      <Register Name="TRG1" Authority="RW" Address="0x40020a60" Width="32" Description="GPIOx Input Interrupt Trigger Register 1"/>
+      <Register Name="-   -" Authority="RW" Address="0x40020a64" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020a68" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020a6c" Width="32" Description=""/>
+      <Register Name="IEEN" Authority="RW" Address="0x40020a70" Width="32" Description="GPIOx IO FORCE INPUT Enable Register"/>
+      <Register Name="IOFUNCOUTCON0" Authority="RW" Address="0x40020a74" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 0"/>
+      <Register Name="IOFUNCOUTCON1" Authority="RW" Address="0x40020a78" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 1"/>
+      <Register Name="IOFUNCOUTCON2" Authority="RW" Address="0x40020a7c" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 2"/>
+      <Register Name="IOFUNCOUTCON3" Authority="RW" Address="0x40020a80" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 3"/>
+    </Peripheral>
+    <Peripheral Name="GPIOB">
+      <Register Name="MODE" Authority="RW" Address="0x40020b00" Width="32" Description="GPIOx Mode Register"/>
+      <Register Name="OTYPE" Authority="RW" Address="0x40020b04" Width="32" Description="GPIOx Open-Drain UP enable Register"/>
+      <Register Name="OSPEEDL" Authority="RW" Address="0x40020b08" Width="32" Description="GPIOx Output Driving Low Register"/>
+      <Register Name="OSPEEDH" Authority="RW" Address="0x40020b0c" Width="32" Description="GPIOx Output Driving High Register"/>
+      <Register Name="PUPL" Authority="RW" Address="0x40020b10" Width="32" Description="GPIOx Pull-up Low Register"/>
+      <Register Name="PUPH" Authority="RW" Address="0x40020b14" Width="32" Description="GPIOx Pull-up High Register"/>
+      <Register Name="PUDL" Authority="RW" Address="0x40020b18" Width="32" Description="GPIOx Pull-down Low Register"/>
+      <Register Name="PUDH" Authority="RW" Address="0x40020b1c" Width="32" Description="GPIOx Pull-down High Register"/>
+      <Register Name="IDAT" Authority="RW" Address="0x40020b20" Width="32" Description="GPIOx input data Register"/>
+      <Register Name="ODAT" Authority="RW" Address="0x40020b24" Width="32" Description="GPIOx output data Register"/>
+      <Register Name="BSR" Authority="RW" Address="0x40020b28" Width="32" Description="GPIOx Bit Set and Reset Register"/>
+      <Register Name="-   -" Authority="RW" Address="0x40020b2c" Width="32" Description=""/>
+      <Register Name="AFRL" Authority="RW" Address="0x40020b30" Width="32" Description="GPIOx Alternate Function Select Low Register"/>
+      <Register Name="AFRH" Authority="RW" Address="0x40020b34" Width="32" Description="GPIOx Alternate Function Select High Register"/>
+      <Register Name="TGL" Authority="RW" Address="0x40020b38" Width="32" Description="GPIOx Toggle Register"/>
+      <Register Name="IMK" Authority="RW" Address="0x40020b3c" Width="32" Description="GPIOx Input Mask Register"/>
+      <Register Name="-   -" Authority="RW" Address="0x40020b40" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020b44" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020b48" Width="32" Description=""/>
+      <Register Name="DEBEN" Authority="RW" Address="0x40020b4c" Width="32" Description="GPIOx Input Debouce Enable Register"/>
+      <Register Name="AIOEN" Authority="RW" Address="0x40020b50" Width="32" Description="GPIOx Analog IO Function Enable Register"/>
+      <Register Name="PND" Authority="RW" Address="0x40020b54" Width="32" Description="GPIOx Input Interrupt Pending Register"/>
+      <Register Name="PNDCLR" Authority="RW" Address="0x40020b58" Width="32" Description="GPIOx Input Interrupt Pending Clear Register"/>
+      <Register Name="TRG0" Authority="RW" Address="0x40020b5c" Width="32" Description="GPIOx Input Interrupt Trigger Register 0"/>
+      <Register Name="TRG1" Authority="RW" Address="0x40020b60" Width="32" Description="GPIOx Input Interrupt Trigger Register 1"/>
+      <Register Name="-   -" Authority="RW" Address="0x40020b64" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020b68" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020b6c" Width="32" Description=""/>
+      <Register Name="IEEN" Authority="RW" Address="0x40020b70" Width="32" Description="GPIOx IO FORCE INPUT Enable Register"/>
+      <Register Name="IOFUNCOUTCON0" Authority="RW" Address="0x40020b74" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 0"/>
+      <Register Name="IOFUNCOUTCON1" Authority="RW" Address="0x40020b78" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 1"/>
+      <Register Name="IOFUNCOUTCON2" Authority="RW" Address="0x40020b7c" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 2"/>
+      <Register Name="IOFUNCOUTCON3" Authority="RW" Address="0x40020b80" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 3"/>
+    </Peripheral>
+    <Peripheral Name="GPIOC">
+      <Register Name="MODE" Authority="RW" Address="0x40020c00" Width="32" Description="GPIOx Mode Register"/>
+      <Register Name="OTYPE" Authority="RW" Address="0x40020c04" Width="32" Description="GPIOx Open-Drain UP enable Register"/>
+      <Register Name="OSPEEDL" Authority="RW" Address="0x40020c08" Width="32" Description="GPIOx Output Driving Low Register"/>
+      <Register Name="OSPEEDH" Authority="RW" Address="0x40020c0c" Width="32" Description="GPIOx Output Driving High Register"/>
+      <Register Name="PUPL" Authority="RW" Address="0x40020c10" Width="32" Description="GPIOx Pull-up Low Register"/>
+      <Register Name="PUPH" Authority="RW" Address="0x40020c14" Width="32" Description="GPIOx Pull-up High Register"/>
+      <Register Name="PUDL" Authority="RW" Address="0x40020c18" Width="32" Description="GPIOx Pull-down Low Register"/>
+      <Register Name="PUDH" Authority="RW" Address="0x40020c1c" Width="32" Description="GPIOx Pull-down High Register"/>
+      <Register Name="IDAT" Authority="RW" Address="0x40020c20" Width="32" Description="GPIOx input data Register"/>
+      <Register Name="ODAT" Authority="RW" Address="0x40020c24" Width="32" Description="GPIOx output data Register"/>
+      <Register Name="BSR" Authority="RW" Address="0x40020c28" Width="32" Description="GPIOx Bit Set and Reset Register"/>
+      <Register Name="-   -" Authority="RW" Address="0x40020c2c" Width="32" Description=""/>
+      <Register Name="AFRL" Authority="RW" Address="0x40020c30" Width="32" Description="GPIOx Alternate Function Select Low Register"/>
+      <Register Name="AFRH" Authority="RW" Address="0x40020c34" Width="32" Description="GPIOx Alternate Function Select High Register"/>
+      <Register Name="TGL" Authority="RW" Address="0x40020c38" Width="32" Description="GPIOx Toggle Register"/>
+      <Register Name="IMK" Authority="RW" Address="0x40020c3c" Width="32" Description="GPIOx Input Mask Register"/>
+      <Register Name="-   -" Authority="RW" Address="0x40020c40" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020c44" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020c48" Width="32" Description=""/>
+      <Register Name="DEBEN" Authority="RW" Address="0x40020c4c" Width="32" Description="GPIOx Input Debouce Enable Register"/>
+      <Register Name="AIOEN" Authority="RW" Address="0x40020c50" Width="32" Description="GPIOx Analog IO Function Enable Register"/>
+      <Register Name="PND" Authority="RW" Address="0x40020c54" Width="32" Description="GPIOx Input Interrupt Pending Register"/>
+      <Register Name="PNDCLR" Authority="RW" Address="0x40020c58" Width="32" Description="GPIOx Input Interrupt Pending Clear Register"/>
+      <Register Name="TRG0" Authority="RW" Address="0x40020c5c" Width="32" Description="GPIOx Input Interrupt Trigger Register 0"/>
+      <Register Name="TRG1" Authority="RW" Address="0x40020c60" Width="32" Description="GPIOx Input Interrupt Trigger Register 1"/>
+      <Register Name="-   -" Authority="RW" Address="0x40020c64" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020c68" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020c6c" Width="32" Description=""/>
+      <Register Name="IEEN" Authority="RW" Address="0x40020c70" Width="32" Description="GPIOx IO FORCE INPUT Enable Register"/>
+      <Register Name="IOFUNCOUTCON0" Authority="RW" Address="0x40020c74" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 0"/>
+      <Register Name="IOFUNCOUTCON1" Authority="RW" Address="0x40020c78" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 1"/>
+      <Register Name="IOFUNCOUTCON2" Authority="RW" Address="0x40020c7c" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 2"/>
+      <Register Name="IOFUNCOUTCON3" Authority="RW" Address="0x40020c80" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 3"/>
+    </Peripheral>
+    <Peripheral Name="GPIOE">
+      <Register Name="MODE" Authority="RW" Address="0x40020e00" Width="32" Description="GPIOx Mode Register"/>
+      <Register Name="OTYPE" Authority="RW" Address="0x40020e04" Width="32" Description="GPIOx Open-Drain UP enable Register"/>
+      <Register Name="OSPEEDL" Authority="RW" Address="0x40020e08" Width="32" Description="GPIOx Output Driving Low Register"/>
+      <Register Name="OSPEEDH" Authority="RW" Address="0x40020e0c" Width="32" Description="GPIOx Output Driving High Register"/>
+      <Register Name="PUPL" Authority="RW" Address="0x40020e10" Width="32" Description="GPIOx Pull-up Low Register"/>
+      <Register Name="PUPH" Authority="RW" Address="0x40020e14" Width="32" Description="GPIOx Pull-up High Register"/>
+      <Register Name="PUDL" Authority="RW" Address="0x40020e18" Width="32" Description="GPIOx Pull-down Low Register"/>
+      <Register Name="PUDH" Authority="RW" Address="0x40020e1c" Width="32" Description="GPIOx Pull-down High Register"/>
+      <Register Name="IDAT" Authority="RW" Address="0x40020e20" Width="32" Description="GPIOx input data Register"/>
+      <Register Name="ODAT" Authority="RW" Address="0x40020e24" Width="32" Description="GPIOx output data Register"/>
+      <Register Name="BSR" Authority="RW" Address="0x40020e28" Width="32" Description="GPIOx Bit Set and Reset Register"/>
+      <Register Name="-  -" Authority="RW" Address="0x40020e2c" Width="32" Description=""/>
+      <Register Name="AFRL" Authority="RW" Address="0x40020e30" Width="32" Description="GPIOx Alternate Function Select Low Register"/>
+      <Register Name="AFRH" Authority="RW" Address="0x40020e34" Width="32" Description="GPIOx Alternate Function Select High Register"/>
+      <Register Name="TGL" Authority="RW" Address="0x40020e38" Width="32" Description="GPIOx Toggle Register"/>
+      <Register Name="IMK" Authority="RW" Address="0x40020e3c" Width="32" Description="GPIOx Input Mask Register"/>
+      <Register Name="-   -" Authority="RW" Address="0x40020e40" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020e44" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020e48" Width="32" Description=""/>
+      <Register Name="DEBEN" Authority="RW" Address="0x40020e4c" Width="32" Description="GPIOx Input Debouce Enable Register"/>
+      <Register Name="AIOEN" Authority="RW" Address="0x40020e50" Width="32" Description="GPIOx Analog IO Function Enable Register"/>
+      <Register Name="PND" Authority="RW" Address="0x40020e54" Width="32" Description="GPIOx Input Interrupt Pending Register"/>
+      <Register Name="PNDCLR" Authority="RW" Address="0x40020e58" Width="32" Description="GPIOx Input Interrupt Pending Clear Register"/>
+      <Register Name="TRG0" Authority="RW" Address="0x40020e5c" Width="32" Description="GPIOx Input Interrupt Trigger Register 0"/>
+      <Register Name="TRG1" Authority="RW" Address="0x40020e60" Width="32" Description="GPIOx Input Interrupt Trigger Register 1"/>
+      <Register Name="-   -" Authority="RW" Address="0x40020e64" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020e68" Width="32" Description=""/>
+      <Register Name="-   -" Authority="RW" Address="0x40020e6c" Width="32" Description=""/>
+      <Register Name="IEEN" Authority="RW" Address="0x40020e70" Width="32" Description="GPIOx IO FORCE INPUT Enable Register"/>
+      <Register Name="IOFUNCOUTCON0" Authority="RW" Address="0x40020e74" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 0"/>
+      <Register Name="IOFUNCOUTCON1" Authority="RW" Address="0x40020e78" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 1"/>
+      <Register Name="IOFUNCOUTCON2" Authority="RW" Address="0x40020e7c" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 2"/>
+      <Register Name="IOFUNCOUTCON3" Authority="RW" Address="0x40020e80" Width="32" Description="GPIOx IO FUNCTION OUT Control Register 3"/>
+    </Peripheral>
+    <Peripheral Name="PMU">
+      <Register Name="LVD_CON" Authority="RW" Address="0x40018000" Width="32" Description="LVD control register"/>
+      <Register Name="LVD_CON1" Authority="RW" Address="0x40018004" Width="32" Description="LVD control register 1"/>
+      <Register Name="LVD_CON2" Authority="RW" Address="0x40018008" Width="32" Description="LVD control register 2"/>
+      <Register Name="CORE_PMUCON0" Authority="RW" Address="0x40018010" Width="32" Description="Core pmu control register 0"/>
+      <Register Name="CORE_PMUCON1" Authority="RW" Address="0x40018014" Width="32" Description="Core pmu control register 1"/>
+      <Register Name="CORE_PMUCON2" Authority="RW" Address="0x40018018" Width="32" Description="Core pmu control register 2"/>
+      <Register Name="CORE_PMUCON3" Authority="RW" Address="0x4001801c" Width="32" Description="Core pmu control register 3"/>
+      <Register Name="CORE_PMUCON4" Authority="RW" Address="0x40018020" Width="32" Description="Core pmu control register 4"/>
+      <Register Name="CORE_PMUCON5" Authority="RW" Address="0x40018024" Width="32" Description="Core pmu control register 5"/>
+      <Register Name="CORE_RFCON0" Authority="RW" Address="0x40018028" Width="32" Description="Core XOSC control register0"/>
+      <Register Name="CORE_PMUCON6" Authority="RW" Address="0x40018030" Width="32" Description="Core pmu control register 6"/>
+      <Register Name="CORE_PMUCON7" Authority="RW" Address="0x40018034" Width="32" Description="Core pmu control register 7"/>
+      <Register Name="CORE_PMUCON8" Authority="RW" Address="0x40018038" Width="32" Description="Core pmu control register 8"/>
+      <Register Name="CORE_PMUCON9" Authority="RW" Address="0x4001803c" Width="32" Description="Core pmu control register 9"/>
+      <Register Name="CORE_PMUCON10" Authority="RW" Address="0x40018040" Width="32" Description="Core pmu control register 10"/>
+      <Register Name="CORE_PMUCON11" Authority="RW" Address="0x40018044" Width="32" Description="Core pmu control register 11"/>
+      <Register Name="CORE_PNDCLR" Authority="RW" Address="0x40018050" Width="32" Description="Pending clear"/>
+      <Register Name="CORE_TMRCON" Authority="RW" Address="0x40018080" Width="32" Description="Clock control register 5"/>
+      <Register Name="CORE_TMRPR" Authority="RW" Address="0x40018084" Width="32" Description="Clock control register 6"/>
+      <Register Name="CORE_TMRRPT" Authority="RW" Address="0x40018088" Width="32" Description="Clock control register 7"/>
+      <Register Name="CORE_TMRTRIM" Authority="RW" Address="0x4001808c" Width="32" Description="XOSC fail monitor register"/>
+      <Register Name="CORE_WKCON" Authority="RW" Address="0x400180a0" Width="32" Description="Wakeup control register"/>
+      <Register Name="CORE_WKCON1" Authority="RW" Address="0x400180a4" Width="32" Description="Wakeup control register1"/>
+      <Register Name="CORE_WKCON2" Authority="RW" Address="0x400180a8" Width="32" Description="Wakeup control register2"/>
+      <Register Name="CORE_SECCON" Authority="RW" Address="0x400180b0" Width="32" Description="Security control register"/>
+      <Register Name="CORE_SECDAT" Authority="RW" Address="0x400180b4" Width="32" Description="Security write data"/>
+      <Register Name="CORE_SECADR" Authority="RW" Address="0x400180b8" Width="32" Description="Security write address"/>
+      <Register Name="CORE_SECKEY" Authority="RW" Address="0x400180bc" Width="32" Description="Security write key"/>
+      <Register Name="CORE_CMPCON" Authority="RW" Address="0x400180c0" Width="32" Description="Compactor controller register."/>
+      <Register Name="CORE_CMPCON1" Authority="RW" Address="0x400180c4" Width="32" Description="Compactor1 controller register."/>
+      <Register Name="CORE_TMR0_CON0" Authority="RW" Address="0x400180d0" Width="32" Description="Always pwm0 control register0"/>
+      <Register Name="CORE_TMR1_CON0" Authority="RW" Address="0x400180d4" Width="32" Description="Always pwm1 control register0"/>
+      <Register Name="CORE_TMR2_CON0" Authority="RW" Address="0x400180d8" Width="32" Description="Always pwm2 control register0"/>
+      <Register Name="CORE_TMR3_CON0" Authority="RW" Address="0x400180dc" Width="32" Description="Always pwm3 control register0"/>
+    </Peripheral>
+    <Peripheral Name="SYSCTRL">
+      <Register Name="SYS_KEY" Authority="RW" Address="0x40020000" Width="32" Description="SYSTEM KEY Register"/>
+      <Register Name="SYS_CON0" Authority="RW" Address="0x40020004" Width="32" Description="SYSTEM Control Register 0"/>
+      <Register Name="SYS_CON1" Authority="RW" Address="0x40020008" Width="32" Description="SYSTEM Control Register 1"/>
+      <Register Name="SYS_CON2" Authority="RW" Address="0x4002000c" Width="32" Description="SYSTEM Control Register 2"/>
+      <Register Name="SYS_CON3" Authority="RW" Address="0x40020010" Width="32" Description="SYSTEM Control Register 3"/>
+      <Register Name="SYS_CON4" Authority="RW" Address="0x40020014" Width="32" Description="SYSTEM Control Register 4"/>
+      <Register Name="SYS_CON5" Authority="RW" Address="0x40020018" Width="32" Description="SYSTEM Control Register 5"/>
+      <Register Name="SYS_CON6" Authority="RW" Address="0x4002001c" Width="32" Description="SYSTEM Control Register 6"/>
+      <Register Name="SYS_CON7" Authority="RW" Address="0x40020020" Width="32" Description="SYSTEM Control Register 7"/>
+      <Register Name="SYS_CON8" Authority="RW" Address="0x40020024" Width="32" Description="SYSTEM Control Register 8"/>
+      <Register Name="SYS_CON9" Authority="RW" Address="0x40020028" Width="32" Description="SYSTEM Control Register 9"/>
+      <Register Name="SYS_CON10" Authority="RW" Address="0x4002002c" Width="32" Description="SYSTEM Control Register 1"/>
+      <Register Name="SYS_CON11" Authority="RW" Address="0x40020030" Width="32" Description="SYSTEM Control Register 1"/>
+      <Register Name="SYS_CON12" Authority="RW" Address="0x40020034" Width="32" Description="SYSTEM Control Register 1"/>
+      <Register Name="SYS_CON13" Authority="RW" Address="0x40020038" Width="32" Description="SYSTEM Control Register 1"/>
+      <Register Name="SYS_CON14" Authority="RW" Address="0x4002003c" Width="32" Description="SYSTEM Control Register 1"/>
+      <Register Name="SYS_CON15" Authority="RW" Address="0x40020040" Width="32" Description="SYSTEM Control Register 1"/>
+      <Register Name="CLK_CON0" Authority="RW" Address="0x40020044" Width="32" Description="CLK Control Register 0"/>
+      <Register Name="CLK_CON1" Authority="RW" Address="0x40020048" Width="32" Description="CLK Control Register 1"/>
+      <Register Name="CLK_CON2" Authority="RW" Address="0x4002004c" Width="32" Description="CLK Control Register 2"/>
+      <Register Name="CLK_CON3" Authority="RW" Address="0x40020050" Width="32" Description="CLK Control Register 3"/>
+      <Register Name="CLK_CON4" Authority="RW" Address="0x40020054" Width="32" Description="CLK Control Register 4"/>
+      <Register Name="CLK_CON5" Authority="RW" Address="0x40020058" Width="32" Description="CLK Control Register 5"/>
+      <Register Name="CHIP_ID" Authority="RW" Address="0x4002005c" Width="32" Description="CHIP ID AND DCN Register"/>
+      <Register Name="CLK_CON6" Authority="RW" Address="0x40020060" Width="32" Description="CLK Control Register 6"/>
+      <Register Name="CLK_CON7" Authority="RW" Address="0x40020064" Width="32" Description="CLK Control Register 7"/>
+      <Register Name="SRAM0_PD_CON" Authority="RW" Address="0x40020068" Width="32" Description="SRAM0 Power-Down Control Register"/>
+      <Register Name="AIP_CON0" Authority="RW" Address="0x4002006c" Width="32" Description="Analog Module Control Register 0"/>
+      <Register Name="AIP_CON1" Authority="RW" Address="0x40020070" Width="32" Description="Analog Module Control Register 1"/>
+      <Register Name="IO_MAP" Authority="RW" Address="0x40020074" Width="32" Description="IO Function Map Register"/>
+      <Register Name="EFUSE_CON" Authority="RW" Address="0x40020078" Width="32" Description="Efuse Protect Control Register"/>
+      <Register Name="SYS_ERR0" Authority="RW" Address="0x4002007c" Width="32" Description="SYSTEM Error Status Register 0"/>
+      <Register Name="SYS_ERR1" Authority="RW" Address="0x40020080" Width="32" Description="SYSTEM Error Status Register 1"/>
+      <Register Name="HOSC_MNT" Authority="RW" Address="0x40020084" Width="32" Description="XOSC Monitor Register"/>
+      <Register Name="WK_CTRL" Authority="RW" Address="0x40020088" Width="32" Description="Wake Up Control Register"/>
+      <Register Name="LP_CTRL" Authority="RW" Address="0x4002008c" Width="32" Description="Low Power Control Register"/>
+      <Register Name="MBIST_CTRL" Authority="RW" Address="0x40020090" Width="32" Description="MBIST Control Register"/>
+      <Register Name="MPE0" Authority="RW" Address="0x40020094" Width="32" Description="SRAM Write Protect Enable Register 0"/>
+      <Register Name="MPE1" Authority="RW" Address="0x40020098" Width="32" Description="SRAM Write Protect Enable Register 1"/>
+      <Register Name="MPE2" Authority="RW" Address="0x4002009c" Width="32" Description="SRAM Write Protect Enable Register 2"/>
+      <Register Name="MPE3" Authority="RW" Address="0x400200a0" Width="32" Description="SRAM Write Protect Enable Register 3"/>
+      <Register Name="MPE4" Authority="RW" Address="0x400200a4" Width="32" Description="SRAM Write Protect Enable Register 4"/>
+      <Register Name="MPE5" Authority="RW" Address="0x400200a8" Width="32" Description="SRAM Write Protect Enable Register 5"/>
+      <Register Name="MPE0_PND" Authority="RW" Address="0x400200ac" Width="32" Description="SRAM Write Protect Pending Register 0"/>
+      <Register Name="MPE1_PND" Authority="RW" Address="0x400200b0" Width="32" Description="SRAM Write Protect Pending Register 1"/>
+      <Register Name="MPE2_PND" Authority="RW" Address="0x400200b4" Width="32" Description="SRAM Write Protect Pending Register 2"/>
+      <Register Name="MPE3_PND" Authority="RW" Address="0x400200b8" Width="32" Description="SRAM Write Protect Pending Register 3"/>
+      <Register Name="MPE4_PND" Authority="RW" Address="0x400200bc" Width="32" Description="SRAM Write Protect Pending Register 4"/>
+      <Register Name="MPE5_PND" Authority="RW" Address="0x400200c0" Width="32" Description="SRAM Write Protect Pending Register 5"/>
+      <Register Name="MODE_REG" Authority="RW" Address="0x400200c4" Width="32" Description="SYSTEM Mode Register"/>
+      <Register Name="MBIST_MISR" Authority="RW" Address="0x400200c8" Width="32" Description="ROM Mbist Test Result Register"/>
+      <Register Name="MBIST_MISR1" Authority="RW" Address="0x400200cc" Width="32" Description="Mbist Test Result Register 1"/>
+      <Register Name="MBIST_MISR2" Authority="RW" Address="0x400200d0" Width="32" Description="Mbist Test Result Register 2"/>
+      <Register Name="MBIST_MISR3" Authority="RW" Address="0x400200d4" Width="32" Description="Mbist Test Result Register 3"/>
+      <Register Name="MBIST_MISR4" Authority="RW" Address="0x400200d8" Width="32" Description="Mbist Test Result Register 4"/>
+      <Register Name="MBIST_MISR5" Authority="RW" Address="0x400200dc" Width="32" Description="Mbist Test Result Register 5"/>
+      <Register Name="MBIST_MISR6" Authority="RW" Address="0x400200e0" Width="32" Description="Mbist Test Result Register 6"/>
+      <Register Name="MBIST_MISR7" Authority="RW" Address="0x400200e4" Width="32" Description="Mbist Test Result Register 7"/>
+      <Register Name="USB20_PHY_CFG0" Authority="RW" Address="0x400200e8" Width="32" Description="USB2.0 PHY Configure Register 0"/>
+      <Register Name="USB20_PHY_CFG1" Authority="RW" Address="0x400200ec" Width="32" Description="USB2.0 PHY Configure Register 1"/>
+      <Register Name="USB20_PHY_CFG2" Authority="RW" Address="0x400200f0" Width="32" Description="USB2.0 PHY Configure Register 2"/>
+      <Register Name="USB20_PHY_CFG3" Authority="RW" Address="0x400200f4" Width="32" Description="USB2.0 PHY Configure Register 3"/>
+      <Register Name="USB20_PHY_DBG0" Authority="RW" Address="0x400200f8" Width="32" Description="USB2.0 PHY Debug Register 0"/>
+      <Register Name="USB20_PHY_DBG1" Authority="RW" Address="0x400200fc" Width="32" Description="USB2.0 PHY Debug Register 1"/>
+      <Register Name="IOFUNCINCON0" Authority="RW" Address="0x40020140" Width="32" Description="IO Input Function Configure Register 0"/>
+      <Register Name="IOFUNCINCON1" Authority="RW" Address="0x40020144" Width="32" Description="IO Input Function Configure Register 1"/>
+      <Register Name="IOFUNCINCON2" Authority="RW" Address="0x40020148" Width="32" Description="IO Input Function Configure Register 2"/>
+      <Register Name="IOFUNCINCON3" Authority="RW" Address="0x4002014c" Width="32" Description="IO Input Function Configure Register 3"/>
+      <Register Name="IOFUNCINCON4" Authority="RW" Address="0x40020150" Width="32" Description="IO Input Function Configure Register 4"/>
+      <Register Name="IOFUNCINCON5" Authority="RW" Address="0x40020154" Width="32" Description="IO Input Function Configure Register 5"/>
+      <Register Name="IOFUNCINCON6" Authority="RW" Address="0x40020158" Width="32" Description="IO Input Function Configure Register 6"/>
+      <Register Name="IOFUNCINCON7" Authority="RW" Address="0x4002015c" Width="32" Description="IO Input Function Configure Register 7"/>
+      <Register Name="IOFUNCINCON8" Authority="RW" Address="0x40020160" Width="32" Description="IO Input Function Configure Register 8"/>
+      <Register Name="IOFUNCINCON9" Authority="RW" Address="0x40020164" Width="32" Description="IO Input Function Configure Register 9"/>
+      <Register Name="IOFUNCINCON10" Authority="RW" Address="0x40020168" Width="32" Description="IO Input Function Configure Register 10"/>
+      <Register Name="IOFUNCINCON11" Authority="RW" Address="0x4002016c" Width="32" Description="IO Input Function Configure Register 11"/>
+      <Register Name="IOFUNCINCON12" Authority="RW" Address="0x40020170" Width="32" Description="IO Input Function Configure Register 12"/>
+      <Register Name="IOFUNCINCON13" Authority="RW" Address="0x40020174" Width="32" Description="IO Input Function Configure Register 13"/>
+      <Register Name="IOFUNCINCON14" Authority="RW" Address="0x40020178" Width="32" Description="IO Input Function Configure Register 14"/>
+      <Register Name="IOFUNCINCON15" Authority="RW" Address="0x4002017c" Width="32" Description="IO Input Function Configure Register 15"/>
+      <Register Name="IOFUNCMASK0" Authority="RW" Address="0x40020180" Width="32" Description="IO Function Mask Register 0"/>
+      <Register Name="QSPI_MAP_CTL" Authority="RW" Address="0x40020184" Width="32" Description="QSPI IO Map Control Register"/>
+      <Register Name="QSPI_ENCDEC_CON0" Authority="RW" Address="0x40020188" Width="32" Description="QSPI Enc Dec Control Register 0"/>
+      <Register Name="QSPI_ENCDEC_CON1" Authority="RW" Address="0x4002018c" Width="32" Description="QSPI Enc Dec Control Register 1"/>
+      <Register Name="TRNG" Authority="RW" Address="0x40020190" Width="32" Description="True Random Data Register"/>
+      <Register Name="DCRC_TRIM" Authority="RW" Address="0x40020194" Width="32" Description="DC-DC RC Freq Trim Register"/>
+      <Register Name="CPU1_CON0" Authority="RW" Address="0x40020198" Width="32" Description="DC-DC RC Freq Trim Register"/>
+      <Register Name="CPU1_CON1" Authority="RW" Address="0x4002019C" Width="32" Description="DC-DC RC Freq Trim Register"/>
+      <Register Name="IOFUNCMASK1" Authority="RW" Address="0x400201A0" Width="32" Description="DC-DC RC Freq Trim Register"/>
+      <Register Name="PE16CON" Authority="RW" Address="0x400201a4" Width="32" Description="DC-DC RC Freq Trim Register"/>
+    </Peripheral>
+    <Peripheral Name="EFUSE">
+      <Register Name="EFUSE_CON" Authority="RW" Address="0x4000a000" Width="32" Description="EFUSE Control Register"/>
+      <Register Name="EFUSE_TIME_CON0" Authority="RW" Address="0x4000a004" Width="32" Description="EFUSE Timing Register 0"/>
+      <Register Name="EFUSE_TIME_CON1" Authority="RW" Address="0x4000a008" Width="32" Description="EFUSE Timing Register 1"/>
+      <Register Name="EFUSE_TIME_CON2" Authority="RW" Address="0x4000a00c" Width="32" Description="EFUSE Timing Register 2"/>
+      <Register Name="EFUSE_STATUS" Authority="RW" Address="0x4000a010" Width="32" Description="EFUSE Status Register"/>
+      <Register Name="EFUSE_ADDR_CNT" Authority="RW" Address="0x4000a014" Width="32" Description="EFUSE Address Register"/>
+      <Register Name="EFUSE_DATA" Authority="RW" Address="0x4000a018" Width="32" Description="EFUSE Data Register"/>
+    </Peripheral>
+    <Peripheral Name="SDHOST">
+      <Register Name="CFG SDC" Authority="RW" Address="0x40021400" Width="32" Description="Host Configure Register"/>
+      <Register Name="BAUD" Authority="RW" Address="0x40021404" Width="32" Description="SDC Host Baud Register"/>
+      <Register Name="CPTR" Authority="RW" Address="0x40021408" Width="32" Description="SDC Host CMD Dma Base Address Register"/>
+      <Register Name="DPTR" Authority="RW" Address="0x4002140c" Width="32" Description="SDC Host DATA Dma Base Address Register"/>
+      <Register Name="DCNT" Authority="RW" Address="0x40021410" Width="32" Description="SDC Host DATA Dma Byte Length Register"/>
+      <Register Name="STA SDC" Authority="RW" Address="0x40021414" Width="32" Description="Host CMD and DATA FSM Register"/>
+      <Register Name="CFG1" Authority="RW" Address="0x40021418" Width="32" Description="SDC Host Configure Register 1"/>
+	  <Register Name="ISMP" Authority="RW" Address="0x4002141c" Width="32" Description="SDC Host Input Sample Point Register"/>
+    </Peripheral>
+    <Peripheral Name="SDIO_SLAVE">
+      <Register Name="DATA_PORT" Authority="RW" Address="0x40040000" Width="32" Description=""/>
+      <Register Name="INT_ID" Authority="RW" Address="0x40040004" Width="32" Description=""/>
+      <Register Name="CIS_FUNC0_ADDR" Authority="RW" Address="0x40040008" Width="32" Description=""/>
+      <Register Name="CIS_FUNC1_ADDR" Authority="RW" Address="0x4004000c" Width="32" Description=""/>
+      <Register Name="CSA_ADDR" Authority="RW" Address="0x40040010" Width="32" Description=""/>
+      <Register Name="READ_ADDR" Authority="RW" Address="0x40040014" Width="32" Description=""/>
+      <Register Name="WRITE_ADDR" Authority="RW" Address="0x40040018" Width="32" Description=""/>
+      <Register Name="AHB_TRANS_CNT" Authority="RW" Address="0x4004001c" Width="32" Description=""/>
+      <Register Name="SDIO_TRANS_CNT" Authority="RW" Address="0x40040020" Width="32" Description=""/>
+      <Register Name="CIA" Authority="RW" Address="0x40040024" Width="32" Description=""/>
+      <Register Name="PROGRAM" Authority="RW" Address="0x40040028" Width="32" Description=""/>
+      <Register Name="INT_STATUS" Authority="RW" Address="0x4004002c" Width="32" Description=""/>
+      <Register Name="INT_ENABLE" Authority="RW" Address="0x40040030" Width="32" Description=""/>
+      <Register Name="OCR" Authority="RW" Address="0x40040034" Width="32" Description=""/>
+      <Register Name="CLK_WK" Authority="RW" Address="0x40040038" Width="32" Description=""/>
+      <Register Name="AHB_BURST_SIZE" Authority="RW" Address="0x4004003c" Width="32" Description=""/>
+      <Register Name="AHB_SOFT_RESET" Authority="RW" Address="0x40040040" Width="32" Description=""/>
+      <Register Name="SDIO_TRANS_ADDR" Authority="RW" Address="0x40040044" Width="32" Description=""/>
+      <Register Name="USER_FUNC0" Authority="RW" Address="0x40040048" Width="32" Description=""/>
+      <Register Name="USER_FUNC1" Authority="RW" Address="0x4004004c" Width="32" Description=""/>
+      <Register Name="USER_FUNC2" Authority="RW" Address="0x40040050" Width="32" Description=""/>
+      <Register Name="MIX_FUNC3" Authority="RW" Address="0x40040054" Width="32" Description=""/>
+      <Register Name="DMA_CNT_CTRL" Authority="RW" Address="0x40040058" Width="32" Description=""/>
+      <Register Name="DMA_FINISH_CNT" Authority="RW" Address="0x4004005c" Width="32" Description=""/>
+      <Register Name="FN1_BLOCK_SIZE" Authority="RW" Address="0x40040060" Width="32" Description=""/>
+      <Register Name="FN1_BLOCK_NUM" Authority="RW" Address="0x40040064" Width="32" Description=""/>
+      <Register Name="SDIO_WPRT_STADR" Authority="RW" Address="0x40040068" Width="32" Description=""/>
+      <Register Name="SDIO_WPRT_EDADR" Authority="RW" Address="0x4004006c" Width="32" Description=""/>
+      <Register Name="SDIO_WPRT_CTRL" Authority="RW" Address="0x40040070" Width="32" Description=""/>
+      <Register Name="SDIO_SDFSM" Authority="RW" Address="0x40040074" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="IIS0">
+      <Register Name="I2S_CON" Authority="RW" Address="0x40004900" Width="32" Description="I2S configure Register"/>
+      <Register Name="I2S_BITSET" Authority="RW" Address="0x40004904" Width="32" Description="I2S work width set Register"/>
+      <Register Name="I2S_BAUD" Authority="RW" Address="0x40004908" Width="32" Description="I2S work clock divide Register"/>
+      <Register Name="I2S_WSCON" Authority="RW" Address="0x4000490c" Width="32" Description="I2S ws clock divide Register"/>
+      <Register Name="I2S_STA" Authority="RW" Address="0x40004910" Width="32" Description="I2S state Register"/>
+      <Register Name="I2S_DMASTADR0" Authority="RW" Address="0x40004914" Width="32" Description="I2S DMA start address0 Register"/>
+      <Register Name="I2S_DMASTADR1" Authority="RW" Address="0x40004918" Width="32" Description="I2S DMA start address0 Register"/>
+      <Register Name="I2S_DMALEN" Authority="RW" Address="0x4000491c" Width="32" Description="I2S DMA length Register"/>
+    </Peripheral>
+    <Peripheral Name="IIS1">
+      <Register Name="I2S_CON" Authority="RW" Address="0x40004a00" Width="32" Description="I2S configure Register"/>
+      <Register Name="I2S_BITSET" Authority="RW" Address="0x40004a04" Width="32" Description="I2S work width set Register"/>
+      <Register Name="I2S_BAUD" Authority="RW" Address="0x40004a08" Width="32" Description="I2S work clock divide Register"/>
+      <Register Name="I2S_WSCON" Authority="RW" Address="0x40004a0c" Width="32" Description="I2S ws clock divide Register"/>
+      <Register Name="I2S_STA" Authority="RW" Address="0x40004a10" Width="32" Description="I2S state Register"/>
+      <Register Name="I2S_DMASTADR0" Authority="RW" Address="0x40004a14" Width="32" Description="I2S DMA start address0 Register"/>
+      <Register Name="I2S_DMASTADR1" Authority="RW" Address="0x40004a18" Width="32" Description="I2S DMA start address0 Register"/>
+      <Register Name="I2S_DMALEN" Authority="RW" Address="0x40004a1c" Width="32" Description="I2S DMA length Register"/>
+    </Peripheral>
+    <Peripheral Name="PDM">
+      <Register Name="PDM_CON" Authority="RW" Address="0x40004b00" Width="32" Description="PDM Configure Register"/>
+      <Register Name="PDM_DMACON" Authority="RW" Address="0x40004b04" Width="32" Description="PDM DMA Configure Register"/>
+      <Register Name="PDM_DMASTADR0" Authority="RW" Address="0x40004b08" Width="32" Description="PDM DMA start address 0 Register"/>
+      <Register Name="PDM_DMASTADR1" Authority="RW" Address="0x40004b0c" Width="32" Description="PDM DMA start address 1 Register"/>
+      <Register Name="PDM_DMACNT" Authority="RW" Address="0x40004b10" Width="32" Description="PDM DMA counter 0 Register"/>
+      <Register Name="PDM_DMALEN" Authority="RW" Address="0x40004b14" Width="32" Description="PDM DMA start address0 Register"/>
+      <Register Name="PDM_DMASTA" Authority="RW" Address="0x40004b18" Width="32" Description="PDM DMA start address0 Register"/>
+    </Peripheral>
+    <Peripheral Name="LED">
+      <Register Name="LEDCON" Authority="RW" Address="0x40004b50" Width="32" Description="LED control Register"/>
+      <Register Name="LEDTIME" Authority="RW" Address="0x40004b54" Width="32" Description="LED time control Register"/>
+      <Register Name="LEDDATA0" Authority="RW" Address="0x40004b58" Width="32" Description="LED data Register"/>
+      <Register Name="LEDDATA1" Authority="RW" Address="0x40004b5c" Width="32" Description="LED data Register"/>
+      <Register Name="LEDDATA2" Authority="RW" Address="0x40004b60" Width="32" Description="LED data Register"/>
+      <Register Name="LEDDATA3" Authority="RW" Address="0x40004b64" Width="32" Description="LED data Register"/>
+    </Peripheral>
+    <Peripheral Name="DVP">
+      <Register Name="CON" Authority="RW" Address="0x40005040" Width="32" Description="DVP Configure Register"/>
+      <Register Name="STA" Authority="RW" Address="0x40005044" Width="32" Description="DVP Status Register"/>
+    </Peripheral>
+    <Peripheral Name="SUPTMR">
+      <Register Name="SUPTMR0_CMP" Authority="RW" Address="0x40015600" Width="32" Description="Supper Timer 0 Comparison Value  Register"/>
+      <Register Name="SUPTMR0_CNT" Authority="RW" Address="0x40015604" Width="32" Description="Supper Timer 0 Counter Register"/>
+      <Register Name="SUPTMR1_CON" Authority="RW" Address="0x40015608" Width="32" Description="Supper Timer 1 Control Register"/>
+      <Register Name="SUPTMR1_PR" Authority="RW" Address="0x4001560c" Width="32" Description="Supper Timer 1 Period Register"/>
+      <Register Name="SUPTMR1_CMP" Authority="RW" Address="0x40015610" Width="32" Description="Supper Timer 1 Comparison Value  Register"/>
+      <Register Name="SUPTMR1_CNT" Authority="RW" Address="0x40015614" Width="32" Description="Supper Timer 1 Counter Register"/>
+      <Register Name="SUPTMR2_CON" Authority="RW" Address="0x40015618" Width="32" Description="Supper Timer 2 Control Register"/>
+      <Register Name="SUPTMR2_PR" Authority="RW" Address="0x4001561c" Width="32" Description="Supper Timer 2 Period Register"/>
+      <Register Name="SUPTMR2_CMP" Authority="RW" Address="0x40015620" Width="32" Description="Supper Timer 2 Comparison Value  Register"/>
+      <Register Name="SUPTMR2_CNT" Authority="RW" Address="0x40015624" Width="32" Description="Supper Timer 2 Counter Register"/>
+      <Register Name="SUPTMR3_CON" Authority="RW" Address="0x40015628" Width="32" Description="Supper Timer 3 Control Register"/>
+      <Register Name="SUPTMR3_PR" Authority="RW" Address="0x4001562c" Width="32" Description="Supper Timer 3 Period Register"/>
+      <Register Name="SUPTMR3_CMP" Authority="RW" Address="0x40015630" Width="32" Description="Supper Timer 3 Comparison Value  Register"/>
+      <Register Name="SUPTMR3_CNT" Authority="RW" Address="0x40015634" Width="32" Description="Supper Timer 3 Counter Register"/>
+      <Register Name="SUPTMR4_CON" Authority="RW" Address="0x40015638" Width="32" Description="Supper Timer 4 Control Register"/>
+      <Register Name="SUPTMR4_PR" Authority="RW" Address="0x4001563c" Width="32" Description="Supper Timer 4 Period Register"/>
+      <Register Name="SUPTMR4_CMP" Authority="RW" Address="0x40015640" Width="32" Description="Supper Timer 4 Comparison Value  Register"/>
+      <Register Name="SUPTMR4_CNT" Authority="RW" Address="0x40015644" Width="32" Description="Supper Timer 4 Counter Register"/>
+      <Register Name="SUPTMR5_CON" Authority="RW" Address="0x40015648" Width="32" Description="Supper Timer 5 Control Register"/>
+      <Register Name="SUPTMR5_PR" Authority="RW" Address="0x4001564c" Width="32" Description="Supper Timer 5 Period Register"/>
+      <Register Name="SUPTMR5_CMP" Authority="RW" Address="0x40015650" Width="32" Description="Supper Timer 5 Comparison Value  Register"/>
+      <Register Name="SUPTMR5_CNT" Authority="RW" Address="0x40015654" Width="32" Description="Supper Timer 5 Counter Register"/>
+    </Peripheral>
+    <Peripheral Name="TIMER_ALL">
+      <Register Name="TMR_ALLCON" Authority="RW" Address="0x40015128" Width="32" Description="Timer ALL Control Register"/>
+    </Peripheral>
+    <Peripheral Name="TIMER0">
+      <Register Name="TMR0_CON" Authority="RW" Address="0x40015100" Width="32" Description="Timer0 Control 0 Register"/>
+      <Register Name="TMR0_EN" Authority="RW" Address="0x40015104" Width="32" Description="Timer0 Enable Register"/>
+      <Register Name="TMR0_IE" Authority="RW" Address="0x40015108" Width="32" Description="Timer0 Interrupt Enable Register"/>
+      <Register Name="TMR0_CNT" Authority="RW" Address="0x4001510c" Width="32" Description="Timer0 Counter Register"/>
+      <Register Name="TMR0_FLG" Authority="RW" Address="0x40015110" Width="32" Description="Timer0 Flag Register"/>
+      <Register Name="TMR0_CLR" Authority="RW" Address="0x40015114" Width="32" Description="Timer0 Counter Clear Register"/>
+      <Register Name="TMR0_CAP1" Authority="RW" Address="0x40015118" Width="32" Description="Timer0 Capture1 Register"/>
+      <Register Name="TMR0_CAP2" Authority="RW" Address="0x4001511c" Width="32" Description="Timer0 Capture2 Register"/>
+      <Register Name="TMR0_CAP3" Authority="RW" Address="0x40015120" Width="32" Description="Timer0 Capture3 Register"/>
+      <Register Name="TMR0_CAP4" Authority="RW" Address="0x40015124" Width="32" Description="Timer0 Capture4 Register"/>
+    </Peripheral>
+    <Peripheral Name="TIMER1">
+      <Register Name="TMR1_CON" Authority="RW" Address="0x40015200" Width="32" Description="Timer1 Control 0 Register"/>
+      <Register Name="TMR1_EN" Authority="RW" Address="0x40015204" Width="32" Description="Timer1 Enable Register"/>
+      <Register Name="TMR1_IE" Authority="RW" Address="0x40015208" Width="32" Description="Timer1 Interrupt Enable Register"/>
+      <Register Name="TMR1_CNT" Authority="RW" Address="0x4001520c" Width="32" Description="Timer1 Counter Register"/>
+      <Register Name="TMR1_CLR" Authority="RW" Address="0x40015210" Width="32" Description="Timer1 Counter Clear Register"/>
+      <Register Name="TMR1_FLG" Authority="RW" Address="0x40015214" Width="32" Description="Timer1 Flag Register"/>
+      <Register Name="TMR1_CAP1" Authority="RW" Address="0x40015218" Width="32" Description="Timer1 Capture1 Register"/>
+      <Register Name="TMR1_CAP2" Authority="RW" Address="0x4001521c" Width="32" Description="Timer1 Capture2 Register"/>
+      <Register Name="TMR1_CAP3" Authority="RW" Address="0x40015220" Width="32" Description="Timer1 Capture3 Register"/>
+      <Register Name="TMR1_CAP4" Authority="RW" Address="0x40015224" Width="32" Description="Timer1 Capture4 Register"/>
+      <Register Name="TMR1_DCTL" Authority="RW" Address="0x40015228" Width="32" Description="Timer1 Dma Control Register"/>
+      <Register Name="TMR1_DADR" Authority="RW" Address="0x4001522c" Width="32" Description="Timer1 Dma Address Register"/>
+      <Register Name="TMR1_DLEN" Authority="RW" Address="0x40015230" Width="32" Description="Timer1 Dma Length Register"/>
+      <Register Name="TMR1_DCNT" Authority="RW" Address="0x40015234" Width="32" Description="Timer1 Dma Counter Register"/>
+      <Register Name="TMR1_IR_BCNT" Authority="RW" Address="0x40015238" Width="32" Description="Timer1 Dma Infrared Bit Counter Register"/>
+    </Peripheral>
+    <Peripheral Name="TIMER2">
+      <Register Name="TMR2_CON" Authority="RW" Address="0x40015300" Width="32" Description="Timer2 Control 0 Register"/>
+      <Register Name="TMR2_EN" Authority="RW" Address="0x40015304" Width="32" Description="Timer2 Enable Register"/>
+      <Register Name="TMR2_IE" Authority="RW" Address="0x40015308" Width="32" Description="Timer2 Interrupt Enable Register"/>
+      <Register Name="TMR2_CNT" Authority="RW" Address="0x4001530c" Width="32" Description="Timer2 Counter Register"/>
+      <Register Name="TMR2_CLR" Authority="RW" Address="0x40015310" Width="32" Description="Timer2 Counter Clear Register"/>
+      <Register Name="TMR2_FLG" Authority="RW" Address="0x40015314" Width="32" Description="Timer2 Flag Register"/>
+      <Register Name="TMR2_CAP1" Authority="RW" Address="0x40015318" Width="32" Description="Timer2 Capture1 Register"/>
+      <Register Name="TMR2_CAP2" Authority="RW" Address="0x4001531c" Width="32" Description="Timer2 Capture2 Register"/>
+      <Register Name="TMR2_CAP3" Authority="RW" Address="0x40015320" Width="32" Description="Timer2 Capture3 Register"/>
+      <Register Name="TMR2_CAP4" Authority="RW" Address="0x40015324" Width="32" Description="Timer2 Capture4 Register"/>
+      <Register Name="TMR2_DCTL" Authority="RW" Address="0x40015328" Width="32" Description="Timer2 Dma Control Register"/>
+      <Register Name="TMR2_DADR" Authority="RW" Address="0x4001532c" Width="32" Description="Timer2 Dma Address Register"/>
+      <Register Name="TMR2_DLEN" Authority="RW" Address="0x40015330" Width="32" Description="Timer2 Dma Length Register"/>
+      <Register Name="TMR2_DCNT" Authority="RW" Address="0x40015334" Width="32" Description="Timer2 Dma Counter Register"/>
+      <Register Name="TMR2_IR_BCNT" Authority="RW" Address="0x40015338" Width="32" Description="Timer2 Dma Infrared Bit Counter Register"/>
+    </Peripheral>
+    <Peripheral Name="TIMER3">
+      <Register Name="TMR3_CON" Authority="RW" Address="0x40015400" Width="32" Description="Timer3 Control 0 Register"/>
+      <Register Name="TMR3_EN" Authority="RW" Address="0x40015404" Width="32" Description="Timer3 Enable Register"/>
+      <Register Name="TMR3_IE" Authority="RW" Address="0x40015408" Width="32" Description="Timer3 Interrupt Enable Register"/>
+      <Register Name="TMR3_CNT" Authority="RW" Address="0x4001540c" Width="32" Description="Timer3 Counter Register"/>
+      <Register Name="TMR3_CLR" Authority="RW" Address="0x40015410" Width="32" Description="Timer3 Counter Clear Register"/>
+      <Register Name="TMR3_FLG" Authority="RW" Address="0x40015414" Width="32" Description="Timer3 Flag Register"/>
+      <Register Name="TMR3_CAP1" Authority="RW" Address="0x40015418" Width="32" Description="Timer3 Capture1 Register"/>
+      <Register Name="TMR3_CAP2" Authority="RW" Address="0x4001541c" Width="32" Description="Timer3 Capture2 Register"/>
+      <Register Name="TMR3_CAP3" Authority="RW" Address="0x40015420" Width="32" Description="Timer3 Capture3 Register"/>
+      <Register Name="TMR3_CAP4" Authority="RW" Address="0x40015424" Width="32" Description="Timer3 Capture4 Register"/>
+    </Peripheral>
+    <Peripheral Name="STMR0">
+      <Register Name="STMR0_CTL" Authority="RW" Address="0x40005b00" Width="32" Description="Simple Timer0 Control Register"/>
+      <Register Name="STMR0_CNT" Authority="RW" Address="0x40005b04" Width="32" Description="Simple Timer0 Counter Register"/>
+      <Register Name="STMR0_PR" Authority="RW" Address="0x40005b08" Width="32" Description="Simple Timer0 Period Register"/>
+      <Register Name="STMR0_PWM" Authority="RW" Address="0x40005b0c" Width="32" Description="Simple Timer0 PWM Register"/>
+    </Peripheral>
+    <Peripheral Name="STMR1">
+      <Register Name="STMR1_CTL" Authority="RW" Address="0x40005b10" Width="32" Description="Simple Timer1 Control Register"/>
+      <Register Name="STMR1_CNT" Authority="RW" Address="0x40005b14" Width="32" Description="Simple Timer1 Counter Register"/>
+      <Register Name="STMR1_PR" Authority="RW" Address="0x40005b18" Width="32" Description="Simple Timer1 Period Register"/>
+      <Register Name="STMR1_PWM" Authority="RW" Address="0x40005b1c" Width="32" Description="Simple Timer1 PWM Register"/>
+    </Peripheral>
+    <Peripheral Name="STMR2">
+      <Register Name="STMR2_CTL" Authority="RW" Address="0x40005b20" Width="32" Description="Simple Timer2 Control Register"/>
+      <Register Name="STMR2_CNT" Authority="RW" Address="0x40005b24" Width="32" Description="Simple Timer2 Counter Register"/>
+      <Register Name="STMR2_PR" Authority="RW" Address="0x40005b28" Width="32" Description="Simple Timer2 Period Register"/>
+      <Register Name="STMR2_PWM" Authority="RW" Address="0x40005b2c" Width="32" Description="Simple Timer2 PWM Register"/>
+    </Peripheral>
+    <Peripheral Name="STMR3">
+      <Register Name="STMR3_CTL" Authority="RW" Address="0x40005b30" Width="32" Description="Simple Timer3 Control Register"/>
+      <Register Name="STMR3_CNT" Authority="RW" Address="0x40005b34" Width="32" Description="Simple Timer3 Counter Register"/>
+      <Register Name="STMR3_PR" Authority="RW" Address="0x40005b38" Width="32" Description="Simple Timer3 Period Register"/>
+      <Register Name="STMR3_PWM" Authority="RW" Address="0x40005b3c" Width="32" Description="Simple Timer3 PWM Register"/>
+    </Peripheral>
+    <Peripheral Name="ADKEY0">
+      <Register Name="ADKEY_CON" Authority="RW" Address="0x4001a000" Width="32" Description="ADKEY Configure Register"/>
+      <Register Name="ADKEY_DATA" Authority="RW" Address="0x4001a008" Width="32" Description="ADKEY data Register"/>
+    </Peripheral>
+    <Peripheral Name="ADKEY1">
+      <Register Name="ADKEY_CON" Authority="RW" Address="0x4001a00c" Width="32" Description="ADKEY Configure Register"/>
+      <Register Name="ADKEY_DATA" Authority="RW" Address="0x4001a014" Width="32" Description="ADKEY data Register"/>
+    </Peripheral>
+    <Peripheral Name="SPI0">
+      <Register Name="CON0" Authority="RW" Address="0x40004400" Width="32" Description=""/>
+      <Register Name="CON1" Authority="RW" Address="0x40004404" Width="32" Description=""/>
+      <Register Name="CMD_DATA" Authority="RW" Address="0x40004408" Width="32" Description=""/>
+      <Register Name="TIMECON" Authority="RW" Address="0x4000440c" Width="32" Description=""/>
+      <Register Name="TDMALEN" Authority="RW" Address="0x40004410" Width="32" Description=""/>
+      <Register Name="RDMALEN" Authority="RW" Address="0x40004414" Width="32" Description=""/>
+      <Register Name="TDMACNT" Authority="RW" Address="0x40004418" Width="32" Description=""/>
+      <Register Name="RDMACNT" Authority="RW" Address="0x4000441c" Width="32" Description=""/>
+      <Register Name="TSTADR" Authority="RW" Address="0x40004420" Width="32" Description=""/>
+      <Register Name="RSTADR" Authority="RW" Address="0x40004424" Width="32" Description=""/>
+      <Register Name="STA1" Authority="RW" Address="0x40004428" Width="32" Description=""/>
+      <Register Name="STA2" Authority="RW" Address="0x4000442c" Width="32" Description=""/>
+      <Register Name="SLAVESTA" Authority="RW" Address="0x40004430" Width="32" Description=""/>
+      <Register Name="OWNADRCON" Authority="RW" Address="0x40004434" Width="32" Description=""/>
+      <Register Name="RBUF" Authority="RW" Address="0x40004438" Width="32" Description=""/>
+      <Register Name="TIMEOUTCON" Authority="RW" Address="0x4000443c" Width="32" Description=""/>
+      <Register Name="RX_TIMEOUTCON" Authority="RW" Address="0x40004440" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="SPI1">
+      <Register Name="CON0" Authority="RW" Address="0x40004500" Width="32" Description=""/>
+      <Register Name="CON1" Authority="RW" Address="0x40004504" Width="32" Description=""/>
+      <Register Name="CMD_DATA" Authority="RW" Address="0x40004508" Width="32" Description=""/>
+      <Register Name="TIMECON" Authority="RW" Address="0x4000450c" Width="32" Description=""/>
+      <Register Name="TDMALEN" Authority="RW" Address="0x40004510" Width="32" Description=""/>
+      <Register Name="RDMALEN" Authority="RW" Address="0x40004514" Width="32" Description=""/>
+      <Register Name="TDMACNT" Authority="RW" Address="0x40004518" Width="32" Description=""/>
+      <Register Name="RDMACNT" Authority="RW" Address="0x4000451c" Width="32" Description=""/>
+      <Register Name="TSTADR" Authority="RW" Address="0x40004520" Width="32" Description=""/>
+      <Register Name="RSTADR" Authority="RW" Address="0x40004524" Width="32" Description=""/>
+      <Register Name="STA1" Authority="RW" Address="0x40004528" Width="32" Description=""/>
+      <Register Name="STA2" Authority="RW" Address="0x4000452c" Width="32" Description=""/>
+      <Register Name="SLAVESTA" Authority="RW" Address="0x40004530" Width="32" Description=""/>
+      <Register Name="OWNADRCON" Authority="RW" Address="0x40004534" Width="32" Description=""/>
+      <Register Name="RBUF" Authority="RW" Address="0x40004538" Width="32" Description=""/>
+      <Register Name="TIMEOUTCONA" Authority="RW" Address="0x4000453c" Width="32" Description=""/>
+      <Register Name="RX_TIMEOUTCON" Authority="RW" Address="0x40004540" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="SPI2">
+      <Register Name="CON0" Authority="RW" Address="0x40004600" Width="32" Description=""/>
+      <Register Name="CON1" Authority="RW" Address="0x40004604" Width="32" Description=""/>
+      <Register Name="CMD_DATA" Authority="RW" Address="0x40004608" Width="32" Description=""/>
+      <Register Name="TIMECON" Authority="RW" Address="0x4000460c" Width="32" Description=""/>
+      <Register Name="TDMALEN" Authority="RW" Address="0x40004610" Width="32" Description=""/>
+      <Register Name="RDMALEN" Authority="RW" Address="0x40004614" Width="32" Description=""/>
+      <Register Name="TDMACNT" Authority="RW" Address="0x40004618" Width="32" Description=""/>
+      <Register Name="RDMACNT" Authority="RW" Address="0x4000461c" Width="32" Description=""/>
+      <Register Name="TSTADR" Authority="RW" Address="0x40004620" Width="32" Description=""/>
+      <Register Name="RSTADR" Authority="RW" Address="0x40004624" Width="32" Description=""/>
+      <Register Name="STA1" Authority="RW" Address="0x40004628" Width="32" Description=""/>
+      <Register Name="STA2" Authority="RW" Address="0x4000462c" Width="32" Description=""/>
+      <Register Name="SLAVESTA" Authority="RW" Address="0x40004630" Width="32" Description=""/>
+      <Register Name="OWNADRCON" Authority="RW" Address="0x40004634" Width="32" Description=""/>
+      <Register Name="RBUF" Authority="RW" Address="0x40004638" Width="32" Description=""/>
+      <Register Name="TIMEOUTCON" Authority="RW" Address="0x4000463c" Width="32" Description=""/>
+      <Register Name="RX_TIMEOUTCON" Authority="RW" Address="0x40004640" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="IIC1">
+      <Register Name="CON0" Authority="RW" Address="0x40004500" Width="32" Description=""/>
+      <Register Name="CON1" Authority="RW" Address="0x40004504" Width="32" Description=""/>
+      <Register Name="CMD_DATA" Authority="RW" Address="0x40004508" Width="32" Description=""/>
+      <Register Name="TIMECON" Authority="RW" Address="0x4000450c" Width="32" Description=""/>
+      <Register Name="TDMALEN" Authority="RW" Address="0x40004510" Width="32" Description=""/>
+      <Register Name="RDMALEN" Authority="RW" Address="0x40004514" Width="32" Description=""/>
+      <Register Name="TDMACNT" Authority="RW" Address="0x40004518" Width="32" Description=""/>
+      <Register Name="RDMACNT" Authority="RW" Address="0x4000451c" Width="32" Description=""/>
+      <Register Name="TSTADR" Authority="RW" Address="0x40004520" Width="32" Description=""/>
+      <Register Name="RSTADR" Authority="RW" Address="0x40004524" Width="32" Description=""/>
+      <Register Name="STA1" Authority="RW" Address="0x40004528" Width="32" Description=""/>
+      <Register Name="STA2" Authority="RW" Address="0x4000452c" Width="32" Description=""/>
+      <Register Name="SLAVESTA" Authority="RW" Address="0x40004530" Width="32" Description=""/>
+      <Register Name="OWNADRCON" Authority="RW" Address="0x40004534" Width="32" Description=""/>
+      <Register Name="RBUF" Authority="RW" Address="0x40004538" Width="32" Description=""/>
+      <Register Name="TIMEOUTCON" Authority="RW" Address="0x4000453c" Width="32" Description=""/>
+      <Register Name="RX_TIMEOUTCON" Authority="RW" Address="0x40004540" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="IIC2">
+      <Register Name="CON0" Authority="RW" Address="0x40004600" Width="32" Description=""/>
+      <Register Name="CON1" Authority="RW" Address="0x40004604" Width="32" Description=""/>
+      <Register Name="CMD_DATA" Authority="RW" Address="0x40004608" Width="32" Description=""/>
+      <Register Name="TIMECON" Authority="RW" Address="0x4000460c" Width="32" Description=""/>
+      <Register Name="TDMALEN" Authority="RW" Address="0x40004610" Width="32" Description=""/>
+      <Register Name="RDMALEN" Authority="RW" Address="0x40004614" Width="32" Description=""/>
+      <Register Name="TDMACNT" Authority="RW" Address="0x40004618" Width="32" Description=""/>
+      <Register Name="RDMACNT" Authority="RW" Address="0x4000461c" Width="32" Description=""/>
+      <Register Name="TSTADR" Authority="RW" Address="0x40004620" Width="32" Description=""/>
+      <Register Name="RSTADR" Authority="RW" Address="0x40004624" Width="32" Description=""/>
+      <Register Name="STA1" Authority="RW" Address="0x40004628" Width="32" Description=""/>
+      <Register Name="STA2" Authority="RW" Address="0x4000462c" Width="32" Description=""/>
+      <Register Name="SLAVESTA" Authority="RW" Address="0x40004630" Width="32" Description=""/>
+      <Register Name="OWNADRCON" Authority="RW" Address="0x40004634" Width="32" Description=""/>
+      <Register Name="RBUF" Authority="RW" Address="0x40004638" Width="32" Description=""/>
+      <Register Name="TIMEOUTCON" Authority="RW" Address="0x4000463c" Width="32" Description=""/>
+      <Register Name="RX_TIMEOUTCON" Authority="RW" Address="0x40004640" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="SPI5">
+      <Register Name="CON" Authority="RW" Address="0x40004b20" Width="32" Description="SPI5 CONTROL Register"/>
+      <Register Name="BAUD" Authority="RW" Address="0x40004b24" Width="32" Description="SPI5 BAUD Register"/>
+      <Register Name="DATA" Authority="RW" Address="0x40004b28" Width="32" Description="SPI5 DATA Register"/>
+      <Register Name="STA" Authority="RW" Address="0x40004b2C" Width="32" Description="SPI5 STA Register"/>
+      <Register Name="DMAADR" Authority="RW" Address="0x40004b30" Width="32" Description="SPI5 DMAADR Register"/>
+      <Register Name="DMALEN" Authority="RW" Address="0x40004b34" Width="32" Description="SPI5 DMALEN Register"/>
+    </Peripheral>
+    <Peripheral Name="SPI6">
+      <Register Name="CON" Authority="RW" Address="0x40004b38" Width="32" Description="SPI6 CONTROL Register"/>
+      <Register Name="BAUD" Authority="RW" Address="0x40004b3C" Width="32" Description="SPI6 BAUD Register"/>
+      <Register Name="DATA" Authority="RW" Address="0x40004b40" Width="32" Description="SPI6 DATA Register"/>
+      <Register Name="STA" Authority="RW" Address="0x40004b44" Width="32" Description="SPI6 STA Register"/>
+      <Register Name="DMAADR" Authority="RW" Address="0x40004b48" Width="32" Description="SPI6 DMAADR Register"/>
+      <Register Name="DMALEN" Authority="RW" Address="0x40004b4C" Width="32" Description="SPI6 DMALEN Register"/>
+    </Peripheral>
+    <Peripheral Name="UART0">
+      <Register Name="CON" Authority="RW" Address="0x40004000" Width="32" Description="UART control register"/>
+      <Register Name="BAUD" Authority="RW" Address="0x40004004" Width="32" Description="UART baud register"/>
+      <Register Name="DATA" Authority="RW" Address="0x40004008" Width="32" Description="UART data register"/>
+      <Register Name="STA" Authority="RW" Address="0x4000400c" Width="32" Description="UART state register"/>
+      <Register Name="TSTADR" Authority="RW" Address="0x40004010" Width="32" Description="UART TX DMA start addr register"/>
+      <Register Name="RSTADR" Authority="RW" Address="0x40004014" Width="32" Description="UART RX DMA start addr register"/>
+      <Register Name="TDMALEN" Authority="RW" Address="0x40004018" Width="32" Description="UART TX DMA length register"/>
+      <Register Name="RDMALEN" Authority="RW" Address="0x4000401c" Width="32" Description="UART RX DMA length register"/>
+      <Register Name="TDMACNT" Authority="RW" Address="0x40004020" Width="32" Description="UART TX DMA counter register"/>
+      <Register Name="RDMACNT" Authority="RW" Address="0x40004024" Width="32" Description="UART RX DMA counter register"/>
+      <Register Name="DMACON" Authority="RW" Address="0x40004028" Width="32" Description="UART DMA control register"/>
+      <Register Name="DMASTA" Authority="RW" Address="0x4000402c" Width="32" Description="UART DMA state register"/>
+      <Register Name="RS485_CON" Authority="RW" Address="0x40004030" Width="32" Description="UART RS485 mode control register"/>
+      <Register Name="RS485_DET" Authority="RW" Address="0x40004034" Width="32" Description="UART RS485 mode time control register"/>
+      <Register Name="RS485_TAT" Authority="RW" Address="0x40004038" Width="32" Description="UART RS485 mode time control register"/>
+      <Register Name="TOCON" Authority="RW" Address="0x4000403c" Width="32" Description="UART timeout control register"/>
+    </Peripheral>
+    <Peripheral Name="UART1">
+      <Register Name="CON" Authority="RW" Address="0x40004100" Width="32" Description="UART control register"/>
+      <Register Name="BAUD" Authority="RW" Address="0x40004104" Width="32" Description="UART baud register"/>
+      <Register Name="DATA" Authority="RW" Address="0x40004108" Width="32" Description="UART data register"/>
+      <Register Name="STA" Authority="RW" Address="0x4000410c" Width="32" Description="UART state register"/>
+      <Register Name="TSTADR" Authority="RW" Address="0x40004110" Width="32" Description="UART TX DMA start addr register"/>
+      <Register Name="RSTADR" Authority="RW" Address="0x40004114" Width="32" Description="UART RX DMA start addr register"/>
+      <Register Name="TDMALEN" Authority="RW" Address="0x40004118" Width="32" Description="UART TX DMA length register"/>
+      <Register Name="RDMALEN" Authority="RW" Address="0x4000411c" Width="32" Description="UART RX DMA length register"/>
+      <Register Name="TDMACNT" Authority="RW" Address="0x40004120" Width="32" Description="UART TX DMA counter register"/>
+      <Register Name="RDMACNT" Authority="RW" Address="0x40004124" Width="32" Description="UART RX DMA counter register"/>
+      <Register Name="DMACON" Authority="RW" Address="0x40004128" Width="32" Description="UART DMA control register"/>
+      <Register Name="DMASTA" Authority="RW" Address="0x4000412c" Width="32" Description="UART DMA state register"/>
+      <Register Name="RS485_CON" Authority="RW" Address="0x40004130" Width="32" Description="UART RS485 mode control register"/>
+      <Register Name="RS485_DET" Authority="RW" Address="0x40004134" Width="32" Description="UART RS485 mode time control register"/>
+      <Register Name="RS485_TAT" Authority="RW" Address="0x40004138" Width="32" Description="UART RS485 mode time control register"/>
+      <Register Name="TOCON" Authority="RW" Address="0x4000413c" Width="32" Description="UART timeout control register"/>
+    </Peripheral>
+    <Peripheral Name="UART4">
+      <Register Name="CON" Authority="RW" Address="0x40004b70" Width="32" Description="UART CONTROL Register"/>
+      <Register Name="BAUD" Authority="RW" Address="0x40004b74" Width="32" Description="UART BAUD Register"/>
+      <Register Name="DATA" Authority="RW" Address="0x40004b78" Width="32" Description="UART DATA Register"/>
+      <Register Name="STA" Authority="OO" Address="0x40004b7c" Width="32" Description="UART STA Register  did not use"/>
+      <Register Name="DMAADR" Authority="RW" Address="0x40004b80" Width="32" Description="UART DMAADR Register"/>
+      <Register Name="DMALEN" Authority="RW" Address="0x40004b84" Width="32" Description="UART DMALEN Register"/>
+      <Register Name="DMACON" Authority="RW" Address="0x40004b88" Width="32" Description="UART DMACON Register"/>
+    </Peripheral>
+    <Peripheral Name="UART5">
+      <Register Name="CON" Authority="RW" Address="0x40004b90" Width="32" Description="UART CONTROL Register"/>
+      <Register Name="BAUD" Authority="RW" Address="0x40004b94" Width="32" Description="UART BAUD Register"/>
+      <Register Name="DATA" Authority="RW" Address="0x40004b98" Width="32" Description="UART DATA Register"/>
+      <Register Name="STA" Authority="RW" Address="0x40004b9c" Width="32" Description="UART STA Register  did not use"/>
+      <Register Name="DMAADR" Authority="RW" Address="0x40004ba0" Width="32" Description="UART DMAADR Register"/>
+      <Register Name="DMALEN" Authority="RW" Address="0x40004ba4" Width="32" Description="UART DMALEN Register"/>
+      <Register Name="DMACON" Authority="RW" Address="0x40004ba8" Width="32" Description="UART DMACON Register"/>
+    </Peripheral>
+    <Peripheral Name="GMAC">
+      <Register Name="CSR0" Authority="RW" Address="0x40071000" Width="32" Description=""/>
+      <Register Name="CSR1" Authority="RW" Address="0x40071004" Width="32" Description=""/>
+      <Register Name="CSR2" Authority="RW" Address="0x40071008" Width="32" Description=""/>
+      <Register Name="CSR3" Authority="RW" Address="0x4007100c" Width="32" Description=""/>
+      <Register Name="CSR4" Authority="RW" Address="0x40071010" Width="32" Description=""/>
+      <Register Name="CSR5" Authority="RW" Address="0x40071014" Width="32" Description=""/>
+      <Register Name="CSR6" Authority="RW" Address="0x40071018" Width="32" Description=""/>
+      <Register Name="CSR7" Authority="RW" Address="0x4007101c" Width="32" Description=""/>
+      <Register Name="RESERVED" Authority="RW" Address="0x40071020" Width="32" Description=""/>
+      <Register Name="CSR9" Authority="RW" Address="0x40071024" Width="32" Description=""/>
+      <Register Name="CSR10" Authority="RW" Address="0x40071028" Width="32" Description=""/>
+      <Register Name="CSR11" Authority="RW" Address="0x4007102c" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="M2M_DMA0">
+      <Register Name="DMA0_CON" Authority="RW" Address="0x40021200" Width="32" Description="DMA0 config"/>
+      <Register Name="DMA0_SAIE" Authority="RW" Address="0x40021204" Width="32" Description="DMA0 state and interrupt enable"/>
+      <Register Name="DMA0_DATA" Authority="RW" Address="0x40021208" Width="32" Description="DMA0 data write to memory"/>
+      <Register Name="DMA0_SADR" Authority="RW" Address="0x4002120c" Width="32" Description="DMA0 source start address"/>
+      <Register Name="DMA0_TADR" Authority="RW" Address="0x40021210" Width="32" Description="DMA0 target start address"/>
+      <Register Name="DMA0_DLEN" Authority="RW" Address="0x40021214" Width="32" Description="DMA0 data byte length"/>
+      <Register Name="DMA0_ISIZE" Authority="RW" Address="0x40021218" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="M2M_DMA1">
+      <Register Name="DMA1_CON" Authority="RW" Address="0x4002121C" Width="32" Description="DMA1 config"/>
+      <Register Name="DMA1_SAIE" Authority="RW" Address="0x40021220" Width="32" Description="DMA1 state and interrupt enable"/>
+      <Register Name="DMA1_DATA" Authority="RW" Address="0x40021224" Width="32" Description="DMA1 data write to memory"/>
+      <Register Name="DMA1_SADR" Authority="RW" Address="0x40021228" Width="32" Description="DMA1 source start address"/>
+      <Register Name="DMA1_TADR" Authority="RW" Address="0x4002122c" Width="32" Description="DMA1 target start address"/>
+      <Register Name="DMA1_DLEN" Authority="RW" Address="0x40021230" Width="32" Description="DMA1 data byte length"/>
+      <Register Name="DMA1_ISIZE" Authority="RW" Address="0x40021234" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="CRC">
+      <Register Name="CRC_CFG" Authority="RW" Address="0x40017000" Width="32" Description="CRC Configure Register"/>
+      <Register Name="CRC_INIT" Authority="RW" Address="0x40017004" Width="32" Description="CRC Initial Register"/>
+      <Register Name="CRC_INV" Authority="RW" Address="0x40017008" Width="32" Description="CRC Inv Register"/>
+      <Register Name="CRC_POLY" Authority="RW" Address="0x4001700c" Width="32" Description="CRC Poly Register"/>
+      <Register Name="CRC_KST" Authority="RW" Address="0x40017010" Width="32" Description="CRC Kick Start Register"/>
+      <Register Name="CRC_STA" Authority="RW" Address="0x40017014" Width="32" Description="CRC Status Register"/>
+      <Register Name="-   -" Authority="RW" Address="0x40017018" Width="32" Description=""/>
+      <Register Name="DMA_ADDR" Authority="RW" Address="0x4001701c" Width="32" Description="CRC DMA Start Address Register"/>
+      <Register Name="DMA_LEN" Authority="RW" Address="0x40017020" Width="32" Description="CRC DMA Length Register"/>
+      <Register Name="CRC_OUT" Authority="RW" Address="0x40017024" Width="32" Description="CRC Result Data Register"/>
+    </Peripheral>
+    <Peripheral Name="SYS_AES">
+      <Register Name="KEY0" Authority="RW" Address="0x40012000" Width="32" Description="Key bit31~bit0 Register"/>
+      <Register Name="KEY1" Authority="RW" Address="0x40012004" Width="32" Description="Key bit63~bit32 Register"/>
+      <Register Name="KEY2" Authority="RW" Address="0x40012008" Width="32" Description="Key bit95~bit64 Register"/>
+      <Register Name="KEY3" Authority="RW" Address="0x4001200c" Width="32" Description="Key bit127~bit96 bits Register"/>
+      <Register Name="KEY4" Authority="RW" Address="0x40012010" Width="32" Description="Key bit159~bit128 Register"/>
+      <Register Name="KEY5" Authority="RW" Address="0x40012014" Width="32" Description="Key bit191~bit160 Register"/>
+      <Register Name="KEY6" Authority="RW" Address="0x40012018" Width="32" Description="Key bit223~bit192 Register"/>
+      <Register Name="KEY7" Authority="RW" Address="0x4001201c" Width="32" Description="Key bit255~bit224 bits Register"/>
+      <Register Name="SADDR" Authority="RW" Address="0x40012020" Width="32" Description="Source Address Register"/>
+      <Register Name="DADDR" Authority="RW" Address="0x40012024" Width="32" Description="Destination Address Register"/>
+      <Register Name="BLOCK_NUM" Authority="RW" Address="0x40012028" Width="32" Description="Block number Register"/>
+      <Register Name="AES_CTRL" Authority="RW" Address="0x40012040" Width="32" Description="AES control Register"/>
+      <Register Name="AES_STAT" Authority="RW" Address="0x40012044" Width="32" Description="AES status Register"/>
+    </Peripheral>
+    <Peripheral Name="TK">
+      <Register Name="TKCONVCON" Authority="RW" Address="0x40006000" Width="32" Description="TouchKey Convert Configure Register"/>
+      <Register Name="TKCSCKDIV0" Authority="RW" Address="0x40006004" Width="32" Description="TouchKey CS Clock Div Register 0"/>
+      <Register Name="TKCSCKDIV1" Authority="RW" Address="0x40006008" Width="32" Description="TouchKey CS Clock Div Register 1"/>
+      <Register Name="TKANACON" Authority="RW" Address="0x4000600c" Width="32" Description="TouchKey Analog Config Register"/>
+      <Register Name="TKCHCON" Authority="RW" Address="0x40006010" Width="32" Description="TouchKey Channel Config Register"/>
+      <Register Name="TKCON0" Authority="RW" Address="0x40006014" Width="32" Description="TouchKey Config Register 0"/>
+      <Register Name="TKCON1" Authority="RW" Address="0x40006018" Width="32" Description="TouchKey Config Register 1"/>
+      <Register Name="TKCON2" Authority="RW" Address="0x4000601c" Width="32" Description="TouchKey Config Register 2"/>
+      <Register Name="TKPN16INIT" Authority="RW" Address="0x40006020" Width="32" Description="TouchKey PN16 for SSC Initial Value Register"/>
+      <Register Name="TKCONVDAT" Authority="RW" Address="0x40006024" Width="32" Description="TouchKey Convert Data Register"/>
+      <Register Name="TKDMAADDR" Authority="RW" Address="0x40006028" Width="32" Description="TouchKey DMA Start Address Register"/>
+    </Peripheral>
+    <Peripheral Name="QSPI">
+      <Register Name="CONFIG" Authority="RW" Address="0x40000000" Width="32" Description=""/>
+      <Register Name="DEV_RDINSTR_CONFIG" Authority="RW" Address="0x40000004" Width="32" Description=""/>
+      <Register Name="DEV_WRINSTR_CONFIG" Authority="RW" Address="0x40000008" Width="32" Description=""/>
+      <Register Name="DEV_DELAY" Authority="RW" Address="0x4000000c" Width="32" Description=""/>
+      <Register Name="READ_DATA_CAPTURE" Authority="RW" Address="0x40000010" Width="32" Description=""/>
+      <Register Name="DEV_SIZE_CONFIG" Authority="RW" Address="0x40000014" Width="32" Description=""/>
+      <Register Name="SRAM_PARTITION" Authority="RW" Address="0x40000018" Width="32" Description=""/>
+      <Register Name="IND_AHB_TRIGGER" Authority="RW" Address="0x4000001c" Width="32" Description=""/>
+      <Register Name="PERIPH_CFG" Authority="RW" Address="0x40000020" Width="32" Description=""/>
+      <Register Name="REMAP_ADD" Authority="RW" Address="0x40000024" Width="32" Description=""/>
+      <Register Name="MODE_BIT" Authority="RW" Address="0x40000028" Width="32" Description=""/>
+      <Register Name="SRAM_FILL_LEVEL" Authority="RW" Address="0x4000002c" Width="32" Description=""/>
+      <Register Name="TX_THRESH" Authority="RW" Address="0x40000030" Width="32" Description=""/>
+      <Register Name="RX_THRESH" Authority="RW" Address="0x40000034" Width="32" Description=""/>
+      <Register Name="WRITE_COMP_CTRL" Authority="RW" Address="0x40000038" Width="32" Description=""/>
+      <Register Name="MAX_NO_OF_POLLS" Authority="RW" Address="0x4000003c" Width="32" Description=""/>
+      <Register Name="INT_STATUS" Authority="RW" Address="0x40000040" Width="32" Description=""/>
+      <Register Name="INT_MASK" Authority="RW" Address="0x40000044" Width="32" Description=""/>
+      <Register Name="WRITE_PROT_L" Authority="RW" Address="0x40000050" Width="32" Description=""/>
+      <Register Name="WRITE_PROT_U" Authority="RW" Address="0x40000054" Width="32" Description=""/>
+      <Register Name="WRITE_PROT_CTRL" Authority="RW" Address="0x40000058" Width="32" Description=""/>
+      <Register Name="IND_RD_XFER_CTRL" Authority="RW" Address="0x40000060" Width="32" Description=""/>
+      <Register Name="IND_RD_XFER_WMARK" Authority="RW" Address="0x40000064" Width="32" Description=""/>
+      <Register Name="IND_RD_XFER_START_ADD" Authority="RW" Address="0x40000068" Width="32" Description=""/>
+      <Register Name="IND_RD_XFER_NUM_BYTES" Authority="RW" Address="0x4000006c" Width="32" Description=""/>
+      <Register Name="IND_WR_XFER_CTRL" Authority="RW" Address="0x40000070" Width="32" Description=""/>
+      <Register Name="IND_WR_XFER_WMARK" Authority="RW" Address="0x40000074" Width="32" Description=""/>
+      <Register Name="IND_WR_XFER_START_ADD" Authority="RW" Address="0x40000078" Width="32" Description=""/>
+      <Register Name="IND_WR_XFER_NUM_BYTES" Authority="RW" Address="0x4000007c" Width="32" Description=""/>
+      <Register Name="IND_AHB_TRIGGER_RANGE" Authority="RW" Address="0x40000080" Width="32" Description=""/>
+      <Register Name="FLASH_CMD_CTRL" Authority="RW" Address="0x40000090" Width="32" Description=""/>
+      <Register Name="FLASH_CMD_ADD" Authority="RW" Address="0x40000094" Width="32" Description=""/>
+      <Register Name="FLASH_CMD_RDATA_L" Authority="RW" Address="0x400000a0" Width="32" Description=""/>
+      <Register Name="FLASH_CMD_RDATA_U" Authority="RW" Address="0x400000a4" Width="32" Description=""/>
+      <Register Name="FLASH_CMD_WDATA_L" Authority="RW" Address="0x400000a8" Width="32" Description=""/>
+      <Register Name="FLASH_CMD_WDATA_U" Authority="RW" Address="0x400000ac" Width="32" Description=""/>
+      <Register Name="FLASH_STATUS" Authority="RW" Address="0x400000b0" Width="32" Description=""/>
+      <Register Name="READ_DATA_CAPTURE_EXT" Authority="RW" Address="0x400000E8" Width="32" Description=""/>
+      <Register Name="WRITE_PROT_CTRL_EXT" Authority="RW" Address="0x400000EC" Width="32" Description=""/>
+      <Register Name="DEV_RDINSTR_CONFIG_CS1" Authority="RW" Address="0x400000F0" Width="32" Description=""/>
+      <Register Name="DEV_WRINSTR_CONFIG_CS1" Authority="RW" Address="0x400000F4" Width="32" Description=""/>
+      <Register Name="MODULE_ID" Authority="RW" Address="0x400000fc" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="OSPI">
+      <Register Name="CONFIG" Authority="RW" Address="0x40001000" Width="32" Description=""/>
+      <Register Name="DEV_RDINSTR_CONFIG" Authority="RW" Address="0x40001004" Width="32" Description=""/>
+      <Register Name="DEV_WRINSTR_CONFIG" Authority="RW" Address="0x40001008" Width="32" Description=""/>
+      <Register Name="DEV_DELAY" Authority="RW" Address="0x4000100c" Width="32" Description=""/>
+      <Register Name="READ_DATA_CAPTURE" Authority="RW" Address="0x40001010" Width="32" Description=""/>
+      <Register Name="DEV_SIZE_CONFIG" Authority="RW" Address="0x40001014" Width="32" Description=""/>
+      <Register Name="SRAM_PARTITION" Authority="RW" Address="0x40001018" Width="32" Description=""/>
+      <Register Name="IND_AHB_TRIGGER" Authority="RW" Address="0x4000101c" Width="32" Description=""/>
+      <Register Name="PERIPH_CFG" Authority="RW" Address="0x40001020" Width="32" Description=""/>
+      <Register Name="REMAP_ADD" Authority="RW" Address="0x40001024" Width="32" Description=""/>
+      <Register Name="MODE_BIT" Authority="RW" Address="0x40001028" Width="32" Description=""/>
+      <Register Name="SRAM_FILL_LEVEL" Authority="RW" Address="0x4000102c" Width="32" Description=""/>
+      <Register Name="TX_THRESH" Authority="RW" Address="0x40001030" Width="32" Description=""/>
+      <Register Name="RX_THRESH" Authority="RW" Address="0x40001034" Width="32" Description=""/>
+      <Register Name="WRITE_COMP_CTRL" Authority="RW" Address="0x40001038" Width="32" Description=""/>
+      <Register Name="MAX_NO_OF_POLLS" Authority="RW" Address="0x4000103c" Width="32" Description=""/>
+      <Register Name="INT_STATUS" Authority="RW" Address="0x40001040" Width="32" Description=""/>
+      <Register Name="INT_MASK" Authority="RW" Address="0x40001044" Width="32" Description=""/>
+      <Register Name="WRITE_PROT_L" Authority="RW" Address="0x40001050" Width="32" Description=""/>
+      <Register Name="WRITE_PROT_U" Authority="RW" Address="0x40001054" Width="32" Description=""/>
+      <Register Name="WRITE_PROT_CTRL" Authority="RW" Address="0x40001058" Width="32" Description=""/>
+      <Register Name="IND_RD_XFER_CTRL" Authority="RW" Address="0x40001060" Width="32" Description=""/>
+      <Register Name="IND_RD_XFER_WMARK" Authority="RW" Address="0x40001064" Width="32" Description=""/>
+      <Register Name="IND_RD_XFER_START_ADD" Authority="RW" Address="0x40001068" Width="32" Description=""/>
+      <Register Name="IND_RD_XFER_NUM_BYTES" Authority="RW" Address="0x4000106c" Width="32" Description=""/>
+      <Register Name="IND_WR_XFER_CTRL" Authority="RW" Address="0x40001070" Width="32" Description=""/>
+      <Register Name="IND_WR_XFER_WMARK" Authority="RW" Address="0x40001074" Width="32" Description=""/>
+      <Register Name="IND_WR_XFER_START_ADD" Authority="RW" Address="0x40001078" Width="32" Description=""/>
+      <Register Name="IND_WR_XFER_NUM_BYTES" Authority="RW" Address="0x4000107c" Width="32" Description=""/>
+      <Register Name="IND_AHB_TRIGGER_RANGE" Authority="RW" Address="0x40001080" Width="32" Description=""/>
+      <Register Name="FLASH_CMD_CTRL_MEM" Authority="RW" Address="0x4000108C" Width="32" Description=""/>
+      <Register Name="FLASH_CMD_CTRL" Authority="RW" Address="0x40001090" Width="32" Description=""/>
+      <Register Name="FLASH_CMD_ADD" Authority="RW" Address="0x40001094" Width="32" Description=""/>
+      <Register Name="FLASH_CMD_RDATA_L" Authority="RW" Address="0x400010a0" Width="32" Description=""/>
+      <Register Name="FLASH_CMD_RDATA_U" Authority="RW" Address="0x400010a4" Width="32" Description=""/>
+      <Register Name="FLASH_CMD_WDATA_L" Authority="RW" Address="0x400010a8" Width="32" Description=""/>
+      <Register Name="FLASH_CMD_WDATA_U" Authority="RW" Address="0x400010ac" Width="32" Description=""/>
+      <Register Name="FLASH_STATUS" Authority="RW" Address="0x400010b0" Width="32" Description=""/>
+      <Register Name="PHY_CONFIG" Authority="RW" Address="0x400010b4" Width="32" Description=""/>
+      <Register Name="PHY_DLL_MASTER_CONFIG" Authority="RW" Address="0x400010b8" Width="32" Description=""/>
+      <Register Name="DLL_OBSERVABLE_L" Authority="RW" Address="0x400010bC" Width="32" Description=""/>
+      <Register Name="DLL_OBSERVABLE_U" Authority="RW" Address="0x400010C0" Width="32" Description=""/>
+      <Register Name="NEW_ADD_CONFIG0" Authority="RW" Address="0x400010D8" Width="32" Description=""/>
+      <Register Name="NEW_ADD_CONFIG1" Authority="RW" Address="0x400010DC" Width="32" Description=""/>
+      <Register Name="OPCODE_EXT_L" Authority="RW" Address="0x400010E0" Width="32" Description=""/>
+      <Register Name="OPCODE_EXT_U" Authority="RW" Address="0x400010E4" Width="32" Description=""/>
+      <Register Name="READ_DATA_CAPTURE_EXT" Authority="RW" Address="0x400010E8" Width="32" Description=""/>
+      <Register Name="WRITE_PROT_CTRL_EXT" Authority="RW" Address="0x400010EC" Width="32" Description=""/>
+      <Register Name="DEV_RDINSTR_CONFIG_CS1" Authority="RW" Address="0x400010F0" Width="32" Description=""/>
+      <Register Name="DEV_WRINSTR_CONFIG_CS1" Authority="RW" Address="0x400010F4" Width="32" Description=""/>
+      <Register Name="MODULE_ID" Authority="RW" Address="0x400010fc" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="SYSMNT">
+      <Register Name="CTRL" Authority="RW" Address="0x40021300" Width="32" Description="System monitor control Register"/>
+      <Register Name="PND" Authority="RW" Address="0x40021304" Width="32" Description="System monitor pending Register"/>
+      <Register Name="CLR" Authority="RW" Address="0x40021308" Width="32" Description="System monitor clear Register"/>
+      <Register Name="RD" Authority="RW" Address="0x4002130c" Width="32" Description="System monitor read flag Register"/>
+      <Register Name="WR" Authority="RW" Address="0x40021310" Width="32" Description="System monitor write flag Register"/>
+      <Register Name="CPU_PC0" Authority="RW" Address="0x40021314" Width="32" Description="CPU current PC register"/>
+      <Register Name="CPU_PC1" Authority="RW" Address="0x40021318" Width="32" Description="CPU excute PC register when error"/>
+      <Register Name="CPU_PC2" Authority="RW" Address="0x4002131c" Width="32" Description="CPU pre1-excute PC register when error"/>
+      <Register Name="CPU_PC3" Authority="RW" Address="0x40021320" Width="32" Description="CPU pre2-excute PC register when error"/>
+      <Register Name="CH_LMT_L" Authority="RW" Address="0x40021324" Width="32" Description="Channel limit low register"/>
+      <Register Name="CH_LMT_H" Authority="RW" Address="0x40021328" Width="32" Description="Channel limit high register"/>
+      <Register Name="CH_ERR_ADR" Authority="RW" Address="0x4002132c" Width="32" Description="Channel acess error address register"/>
+    </Peripheral>
+    <Peripheral Name="USB20">
+      <Register Name="SIEM_FADDR" Authority="RW" Address="0x400F0000" Width="8" Description=""/>
+      <Register Name="SIEM_POWER" Authority="RW" Address="0x400F0001" Width="8" Description=""/>
+      <Register Name="SIEM_INTRTX1" Authority="RW" Address="0x400F0002" Width="8" Description=""/>
+      <Register Name="SIEM_INTRTX2" Authority="RW" Address="0x400F0003" Width="8" Description=""/>
+      <Register Name="SIEM_INTRRX1" Authority="RW" Address="0x400F0004" Width="8" Description=""/>
+      <Register Name="SIEM_INTRRX2" Authority="RW" Address="0x400F0005" Width="8" Description=""/>
+      <Register Name="SIEM_INTRTX1E" Authority="RW" Address="0x400F0006" Width="8" Description=""/>
+      <Register Name="SIEM_INTRTX2E" Authority="RW" Address="0x400F0007" Width="8" Description=""/>
+      <Register Name="SIEM_INTRRX1E" Authority="RW" Address="0x400F0008" Width="8" Description=""/>
+      <Register Name="SIEM_INTRRX2E" Authority="RW" Address="0x400F0009" Width="8" Description=""/>
+      <Register Name="SIEM_INTRUSB" Authority="RW" Address="0x400F000a" Width="8" Description=""/>
+      <Register Name="SIEM_INTRUSBE" Authority="RW" Address="0x400F000b" Width="8" Description=""/>
+      <Register Name="SIEM_FRAMENUM1" Authority="RW" Address="0x400F000c" Width="8" Description=""/>
+      <Register Name="SIEM_FRAMENUM2" Authority="RW" Address="0x400F000d" Width="8" Description=""/>
+      <Register Name="SIEM_INDEX" Authority="RW" Address="0x400F000e" Width="8" Description=""/>
+      <Register Name="SIEM_TESTMODE" Authority="RW" Address="0x400F000f" Width="8" Description=""/>
+      <Register Name="SIEM_TXMAXP" Authority="RW" Address="0x400F0010" Width="8" Description=""/>
+      <Register Name="SIEM_TXMAXP_H" Authority="RW" Address="0x400F0011" Width="8" Description=""/>
+      <Register Name="SIEM_TXCSR1" Authority="RW" Address="0x400F0012" Width="8" Description=""/>
+      <Register Name="SIEM_TXCSR2" Authority="RW" Address="0x400F0013" Width="8" Description=""/>
+      <Register Name="SIEM_RXMAXP" Authority="RW" Address="0x400F0014" Width="8" Description=""/>
+      <Register Name="SIEM_RXMAXP_H" Authority="RW" Address="0x400F0015" Width="8" Description=""/>
+      <Register Name="SIEM_RXCSR1" Authority="RW" Address="0x400F0016" Width="8" Description=""/>
+      <Register Name="SIEM_RXCSR2" Authority="RW" Address="0x400F0017" Width="8" Description=""/>
+      <Register Name="SIEM_RXCOUNT1" Authority="RW" Address="0x400F0018" Width="8" Description=""/>
+      <Register Name="SIEM_RXCOUNT2" Authority="RW" Address="0x400F0019" Width="8" Description=""/>
+      <Register Name="SIEM_TXTYPE" Authority="RW" Address="0x400F001a" Width="8" Description=""/>
+      <Register Name="SIEM_TXINTERVAL" Authority="RW" Address="0x400F001b" Width="8" Description=""/>
+      <Register Name="SIEM_RXTYPE" Authority="RW" Address="0x400F001c" Width="8" Description=""/>
+      <Register Name="SIEM_RXINTERVAL" Authority="RW" Address="0x400F001d" Width="8" Description=""/>
+      <Register Name="SIEM_FIFOSIZE" Authority="RW" Address="0x400F001f" Width="8" Description=""/>
+      <Register Name="SIEM_FIFO0" Authority="RW" Address="0x400F0020" Width="8" Description=""/>
+      <Register Name="SIEM_FIFO1" Authority="RW" Address="0x400F0024" Width="8" Description=""/>
+      <Register Name="SIEM_FIFO2" Authority="RW" Address="0x400F0028" Width="8" Description=""/>
+      <Register Name="SIEM_DEVCTL" Authority="RW" Address="0x400F0060" Width="8" Description=""/>
+      <Register Name="SIEM_MISC" Authority="RW" Address="0x400F0061" Width="8" Description=""/>
+      <Register Name="SIEM_TX_FIFOSIZE" Authority="RW" Address="0x400F0062" Width="8" Description=""/>
+      <Register Name="SIEM_RX_FIFOSIZE" Authority="RW" Address="0x400F0063" Width="8" Description=""/>
+      <Register Name="DMA_INT" Authority="RW" Address="0x400F0200" Width="32" Description=""/>
+      <Register Name="DMA1_CTL" Authority="RW" Address="0x400F0204" Width="32" Description=""/>
+      <Register Name="DMA1_ADDR" Authority="RW" Address="0x400F0208" Width="32" Description=""/>
+      <Register Name="DMA1_CNT" Authority="RW" Address="0x400F020c" Width="32" Description=""/>
+      <Register Name="DMA2_CTL" Authority="RW" Address="0x400F0214" Width="32" Description=""/>
+      <Register Name="DMA2_ADDR" Authority="RW" Address="0x400F0218" Width="32" Description=""/>
+      <Register Name="DMA2_CNT" Authority="RW" Address="0x400F021c" Width="32" Description=""/>
+      <Register Name="FIFO_BASE" Authority="RW" Address="0x400F0270" Width="32" Description=""/>
+      <Register Name="ERR_PKT_CNT" Authority="RW" Address="0x400F0274" Width="32" Description=""/>
+      <Register Name="RQPKTCOUNT_EP1" Authority="RW" Address="0x400F0300" Width="32" Description=""/>
+      <Register Name="EP0_TRADDR" Authority="RW" Address="0x400F0380" Width="32" Description=""/>
+      <Register Name="EP1_TXADDR" Authority="RW" Address="0x400F0384" Width="32" Description=""/>
+      <Register Name="EP1_TXLEN" Authority="RW" Address="0x400F0388" Width="32" Description=""/>
+      <Register Name="EP1_RXADDR" Authority="RW" Address="0x400F038c" Width="32" Description=""/>
+      <Register Name="EP1_RXLEN" Authority="RW" Address="0x400F0390" Width="32" Description=""/>
+      <Register Name="EP1_RXLEN_left" Authority="RW" Address="0x400F0394" Width="32" Description=""/>
+      <Register Name="EP2_TXADDR" Authority="RW" Address="0x400F0398" Width="32" Description=""/>
+      <Register Name="EP2_TXLEN" Authority="RW" Address="0x400F039c" Width="32" Description=""/>
+      <Register Name="EP2_RXADDR" Authority="RW" Address="0x400F03a0" Width="32" Description=""/>
+      <Register Name="EP2_RXLEN" Authority="RW" Address="0x400F03a4" Width="32" Description=""/>
+      <Register Name="EP2_RXLEN_LEFT" Authority="RW" Address="0x400F03a8" Width="32" Description=""/>
+      <Register Name="EPX_DMA_CON" Authority="RW" Address="0x400F03ac" Width="32" Description=""/>
+      <Register Name="EPX_DMA_STA" Authority="RW" Address="0x400F03b0" Width="32" Description=""/>
+	  <Register Name="EP3_TXADDR" Authority="RW" Address="0x400F03B4" Width="32" Description=""/>
+      <Register Name="EP3_TXLEN" Authority="RW" Address="0x400F03B8" Width="32" Description=""/>
+      <Register Name="EP3_RXADDR" Authority="RW" Address="0x400F03Bc" Width="32" Description=""/>
+      <Register Name="EP3_RXLEN" Authority="RW" Address="0x400F03C0" Width="32" Description=""/>
+      <Register Name="EP3_RXLEN_left" Authority="RW" Address="0x400F03C4" Width="32" Description=""/>
+      <Register Name="EP4_TXADDR" Authority="RW" Address="0x400F03C8" Width="32" Description=""/>
+      <Register Name="EP4_TXLEN" Authority="RW" Address="0x400F03Cc" Width="32" Description=""/>
+      <Register Name="EP4_RXADDR" Authority="RW" Address="0x400F03D0" Width="32" Description=""/>
+      <Register Name="EP4_RXLEN" Authority="RW" Address="0x400F03D4" Width="32" Description=""/>
+      <Register Name="EP4_RXLEN_LEFT" Authority="RW" Address="0x400F03D8" Width="32" Description=""/>
+	  <Register Name="EPX_DMA_CON1" Authority="RW" Address="0x400F03Dc" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="MJPEG0">
+      <Register Name="CSR0" Authority="RW" Address="0x40005100" Width="32" Description=""/>
+      <Register Name="CSR1" Authority="RW" Address="0x40005104" Width="32" Description=""/>
+      <Register Name="CSR2" Authority="RW" Address="0x40005108" Width="32" Description=""/>
+      <Register Name="CSR3" Authority="RW" Address="0x4000510C" Width="32" Description=""/>
+      <Register Name="CON" Authority="RW" Address="0x40005110" Width="32" Description=""/>
+      <Register Name="STA" Authority="RW" Address="0x40005114" Width="32" Description=""/>
+      <Register Name="DADR" Authority="RW" Address="0x40005118" Width="32" Description=""/>
+      <Register Name="TADR0" Authority="RW" Address="0x4000511C" Width="32" Description=""/>
+      <Register Name="TADR1" Authority="RW" Address="0x40005120" Width="32" Description=""/>
+      <Register Name="DLEN" Authority="RW" Address="0x40005124" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="MJPEG1">
+      <Register Name="CSR0" Authority="RW" Address="0x40005200" Width="32" Description=""/>
+      <Register Name="CSR1" Authority="RW" Address="0x40005204" Width="32" Description=""/>
+      <Register Name="CSR2" Authority="RW" Address="0x40005208" Width="32" Description=""/>
+      <Register Name="CSR3" Authority="RW" Address="0x4000520C" Width="32" Description=""/>
+      <Register Name="CON" Authority="RW" Address="0x40005210" Width="32" Description=""/>
+      <Register Name="STA" Authority="RW" Address="0x40005214" Width="32" Description=""/>
+      <Register Name="DADR" Authority="RW" Address="0x40005218" Width="32" Description=""/>
+      <Register Name="TADR0" Authority="RW" Address="0x4000521C" Width="32" Description=""/>
+      <Register Name="TADR1" Authority="RW" Address="0x40005220" Width="32" Description=""/>
+      <Register Name="DLEN" Authority="RW" Address="0x40005224" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="VPP">
+      <Register Name="CON" Authority="RW" Address="0x40005080" Width="32" Description=""/>
+      <Register Name="SIZE" Authority="RW" Address="0x40005084" Width="32" Description=""/>
+      <Register Name="DLT" Authority="RW" Address="0x40005088" Width="32" Description=""/>
+      <Register Name="DHT" Authority="RW" Address="0x4000508C" Width="32" Description=""/>
+      <Register Name="STA" Authority="RW" Address="0x40005090" Width="32" Description=""/>
+      <Register Name="YADR" Authority="RW" Address="0x40005094" Width="32" Description=""/>
+      <Register Name="UADR" Authority="RW" Address="0x40005098" Width="32" Description=""/>
+      <Register Name="VADR" Authority="RW" Address="0x4000509C" Width="32" Description=""/>
+      <Register Name="YADR1" Authority="RW" Address="0x400050A0" Width="32" Description=""/>
+      <Register Name="UADR1" Authority="RW" Address="0x400050A4" Width="32" Description=""/>
+      <Register Name="VADR1" Authority="RW" Address="0x400050A8" Width="32" Description=""/>
+      <Register Name="IWM0_CON" Authority="RW" Address="0x400050AC" Width="32" Description=""/>
+      <Register Name="IWM0_SIZE" Authority="RW" Address="0x400050B0" Width="32" Description=""/>
+      <Register Name="IWM0_YUV" Authority="RW" Address="0x400050B4" Width="32" Description=""/>
+      <Register Name="IWM0_LADR" Authority="RW" Address="0x400050B8" Width="32" Description=""/>
+      <Register Name="IWM0_IDX0" Authority="RW" Address="0x400050BC" Width="32" Description=""/>
+      <Register Name="IWM0_IDX1" Authority="RW" Address="0x400050C0" Width="32" Description=""/>
+      <Register Name="IWM0_IDX2" Authority="RW" Address="0x400050C4" Width="32" Description=""/>
+      <Register Name="IWM1_CON" Authority="RW" Address="0x400050C8" Width="32" Description=""/>
+      <Register Name="IWM1_SIZE" Authority="RW" Address="0x400050CC" Width="32" Description=""/>
+      <Register Name="IWM1_YUV" Authority="RW" Address="0x400050D0" Width="32" Description=""/>
+      <Register Name="IWM1_LADR" Authority="RW" Address="0x400050D4" Width="32" Description=""/>
+      <Register Name="IPF_DLEN" Authority="RW" Address="0x400050D8" Width="32" Description=""/>
+      <Register Name="IPF_SADR" Authority="RW" Address="0x400050DC" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="PRC">
+      <Register Name="CON" Authority="RW" Address="0x40005000" Width="32" Description=""/>
+      <Register Name="STA" Authority="RW" Address="0x40005004" Width="32" Description=""/>
+      <Register Name="SADR" Authority="RW" Address="0x40005008" Width="32" Description=""/>
+      <Register Name="YADR" Authority="RW" Address="0x4000500C" Width="32" Description=""/>
+      <Register Name="UADR" Authority="RW" Address="0x40005010" Width="32" Description=""/>
+      <Register Name="VADR" Authority="RW" Address="0x40005014" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="OF">
+      <Register Name="CTL0" Authority="RW" Address="0x40005020" Width="32" Description=""/>
+      <Register Name="ADDR0" Authority="RW" Address="0x40005024" Width="32" Description=""/>
+      <Register Name="ADDR1" Authority="RW" Address="0x40005028" Width="32" Description=""/>
+      <Register Name="ACC" Authority="RW" Address="0x4000502C" Width="32" Description=""/>
+      <Register Name="INFO" Authority="RW" Address="0x40005030" Width="32" Description=""/>
+    </Peripheral>
+    <Peripheral Name="LCDC">
+      <Register Name="CON" Authority="RW" Address="0x40007100" Width="32" Description=""/>
+      <Register Name="IFCON" Authority="RW" Address="0x40007104" Width="32" Description=""/>
+      <Register Name="BAUD" Authority="RW" Address="0x40007108" Width="32" Description=""/>
+      <Register Name="CMD" Authority="RW" Address="0x4000710C" Width="32" Description=""/>
+      <Register Name="DATA" Authority="RW" Address="0x40007110" Width="32" Description=""/>
+      <Register Name="LEN" Authority="RW" Address="0x40007114" Width="32" Description=""/>
+      <Register Name="IFSTA" Authority="RW" Address="0x40007118" Width="32" Description=""/>
+      <Register Name="VSYNCON" Authority="RW" Address="0x4000711C" Width="32" Description=""/>
+      <Register Name="HSYNCON" Authority="RW" Address="0x40007120" Width="32" Description=""/>
+      <Register Name="WINCON" Authority="RW" Address="0x40007124" Width="32" Description=""/>
+      <Register Name="VISIBLE_WIN" Authority="RW" Address="0x40007128" Width="32" Description=""/>
+      <Register Name="VISIBLE_START" Authority="RW" Address="0x4000712C" Width="32" Description=""/>
+      <Register Name="ALPHA" Authority="RW" Address="0x40007130" Width="32" Description=""/>
+      <Register Name="PICTURE_SIZE" Authority="RW" Address="0x40007134" Width="32" Description=""/>
+      <Register Name="OSD0_DMA_STADR" Authority="RW" Address="0x40007138" Width="32" Description=""/>
+      <Register Name="OSD0_LUTDMA_STADR" Authority="RW" Address="0x4000713C" Width="32" Description=""/>
+      <Register Name="OSD0_WORD_LEN" Authority="RW" Address="0x40007140" Width="32" Description=""/>
+      <Register Name="OSD0_WINCON" Authority="RW" Address="0x40007144" Width="32" Description=""/>
+      <Register Name="OSD0_START" Authority="RW" Address="0x40007148" Width="32" Description=""/>
+      <Register Name="VIDEO_YDMA_STADR" Authority="RW" Address="0x4000714C" Width="32" Description=""/>
+      <Register Name="VIDEO_UDMA_STADR" Authority="RW" Address="0x40007150" Width="32" Description=""/>
+      <Register Name="VIDEO_VDMA_STADR" Authority="RW" Address="0x40007154" Width="32" Description=""/>
+      <Register Name="VIDEO_WINCON" Authority="RW" Address="0x40007158" Width="32" Description=""/>
+      <Register Name="VIDEO_START" Authority="RW" Address="0x4000715C" Width="32" Description=""/>
+      <Register Name="ROTATE_YDMA_STADR" Authority="RW" Address="0x40007160" Width="32" Description=""/>
+      <Register Name="ROTATE_UDMA_STADR" Authority="RW" Address="0x40007164" Width="32" Description=""/>
+      <Register Name="ROTATE_VDMA_STADR" Authority="RW" Address="0x40007168" Width="32" Description=""/>
+      <Register Name="ROTATE_OUTBUF_LINE_NUM" Authority="RW" Address="0x4000716C" Width="32" Description=""/>
+      <Register Name="CCM_COEF0" Authority="RW" Address="0x40007170" Width="32" Description=""/>
+      <Register Name="CCM_COEF1" Authority="RW" Address="0x40007174" Width="32" Description=""/>
+      <Register Name="CCM_COEF2" Authority="RW" Address="0x40007178" Width="32" Description=""/>
+      <Register Name="CCM_COEF3" Authority="RW" Address="0x4000717C" Width="32" Description=""/>
+    </Peripheral>
+  </config>
+</com.csky.cds.peripheral>
